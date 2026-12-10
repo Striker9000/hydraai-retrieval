@@ -1,0 +1,763 @@
+{
+  "chunk_count": 84,
+  "chunks": [
+    {
+      "chunk_id": "13th_amendment#cross_references_in_this_pack",
+      "citation_id": "13th_amendment",
+      "doc_title": "Thirteenth Amendment to the United States Constitution",
+      "file": "sources/primary/01_13th_Amendment_full_text.md",
+      "group": "primary_sources",
+      "section": "Cross-references in this pack",
+      "text": "- File 06 — Mississippi Black Codes 1865 (the state-level enforcement mechanism that activated the exception clause)\n- Summary 01 — *The New Jim Crow* (Michelle Alexander) for modern continuity of the criminalization pipeline"
+    },
+    {
+      "chunk_id": "13th_amendment#mechanism",
+      "citation_id": "13th_amendment",
+      "doc_title": "Thirteenth Amendment to the United States Constitution",
+      "file": "sources/primary/01_13th_Amendment_full_text.md",
+      "group": "primary_sources",
+      "section": "Mechanism",
+      "text": "The 13th Amendment ended chattel slavery in the United States. The exception clause — *\"except as a punishment for crime whereof the party shall have been duly convicted\"* — preserved involuntary labor as a punishment imposed by criminal courts. This exception is the legal foundation for:\n\n- **Convict leasing** (1865-1928) — Southern states leased prisoners, who were predominantly Black men convicted under newly-passed Black Codes, to private mines, railroads, and plantations. States collected revenue; lessees got cheap labor; Black men died at industrial-accident rates approaching wartime casualties.\n- **Chain gangs** (1865-1955) — county-level labor extraction from convict populations, used for road-building and public works.\n- **Modern prison labor** (1865-present) — federal inmates earn $0.23-$1.15/hour for jobs in UNICOR; state inmates earn comparable or lower wages, often below state minimum wage. The Fair Labor Standards Act exempts incarcerated workers."
+    },
+    {
+      "chunk_id": "13th_amendment#preamble",
+      "citation_id": "13th_amendment",
+      "doc_title": "Thirteenth Amendment to the United States Constitution",
+      "file": "sources/primary/01_13th_Amendment_full_text.md",
+      "group": "primary_sources",
+      "section": null,
+      "text": "**Proposed by Congress:** January 31, 1865\n**Ratified:** December 6, 1865\n**Source:** US National Archives, Bill of Rights and Later Amendments\n**License:** Public domain (US government work)"
+    },
+    {
+      "chunk_id": "13th_amendment#verbatim_text",
+      "citation_id": "13th_amendment",
+      "doc_title": "Thirteenth Amendment to the United States Constitution",
+      "file": "sources/primary/01_13th_Amendment_full_text.md",
+      "group": "primary_sources",
+      "section": "Verbatim text",
+      "text": "**Section 1.** Neither slavery nor involuntary servitude, except as a punishment for crime whereof the party shall have been duly convicted, shall exist within the United States, or any place subject to their jurisdiction.\n\n**Section 2.** Congress shall have power to enforce this article by appropriate legislation."
+    },
+    {
+      "chunk_id": "13th_amendment#where_to_read_the_original",
+      "citation_id": "13th_amendment",
+      "doc_title": "Thirteenth Amendment to the United States Constitution",
+      "file": "sources/primary/01_13th_Amendment_full_text.md",
+      "group": "primary_sources",
+      "section": "Where to read the original",
+      "text": "- US National Archives — `archives.gov/founding-docs/amendments-11-27`\n- Library of Congress — `loc.gov/exhibits/treasures/trr038.html`\n- Yale Avalon Project — `avalon.law.yale.edu/19th_century/amendments.asp`"
+    },
+    {
+      "chunk_id": "13th_amendment#why_this_matters_as_system_design",
+      "citation_id": "13th_amendment",
+      "doc_title": "Thirteenth Amendment to the United States Constitution",
+      "file": "sources/primary/01_13th_Amendment_full_text.md",
+      "group": "primary_sources",
+      "section": "Why this matters as system design",
+      "text": "The 13th Amendment did not abolish forced labor. It abolished forced labor *outside the criminal-justice system*. Combined with state-level Black Codes (passed within months of ratification — see file 06), this created a legal pipeline: criminalize Black behavior under newly-passed state laws → convict in state court → lease the convict for labor. The Amendment's text and the Mississippi Black Codes (1865) were drafted in the same calendar year by the same Reconstruction-era legislators."
+    },
+    {
+      "chunk_id": "14th_amendment#cross_references_in_this_pack",
+      "citation_id": "14th_amendment",
+      "doc_title": "Fourteenth Amendment to the United States Constitution",
+      "file": "sources/primary/02_14th_Amendment_full_text.md",
+      "group": "primary_sources",
+      "section": "Cross-references in this pack",
+      "text": "- File 07 — Plessy v. Ferguson (the case that neutered the Equal Protection Clause)\n- File 08 — Brown v. Board (the case that revived it 58 years later)\n- Summary 02 — *The Color of Law* (Richard Rothstein) for how 14th-Amendment-circumventing housing policy was federally engineered"
+    },
+    {
+      "chunk_id": "14th_amendment#mechanism_how_the_14th_amendment_was_neutered_1873_1896",
+      "citation_id": "14th_amendment",
+      "doc_title": "Fourteenth Amendment to the United States Constitution",
+      "file": "sources/primary/02_14th_Amendment_full_text.md",
+      "group": "primary_sources",
+      "section": "Mechanism — how the 14th Amendment was neutered (1873-1896)",
+      "text": "- **The Slaughterhouse Cases (1873)** — Supreme Court read the Privileges or Immunities Clause as protecting only federal-level rights, not state-level rights. This essentially eliminated the clause as a tool against state discrimination.\n- **United States v. Cruikshank (1876)** — Court ruled the 14th Amendment protected citizens against state actions but not against private violence. Used to dismiss federal charges against the perpetrators of the Colfax Massacre (1873, ~150 Black militiamen killed by white paramilitary in Louisiana).\n- **The Civil Rights Cases (1883)** — Court ruled the 14th Amendment did not authorize Congress to prohibit private discrimination (struck down the Civil Rights Act of 1875).\n- **Plessy v. Ferguson (1896)** — established \"separate but equal\" doctrine, holding that segregation did not violate equal protection. (See file 07.)\n\nBy the late 1890s, the 14th Amendment as drafted was effectively dead for the population it was written to protect. It was revived for civil rights enforcement starting in *Brown v. Board* (1954, file 08) and the federal civil rights legislation of the 1960s."
+    },
+    {
+      "chunk_id": "14th_amendment#preamble",
+      "citation_id": "14th_amendment",
+      "doc_title": "Fourteenth Amendment to the United States Constitution",
+      "file": "sources/primary/02_14th_Amendment_full_text.md",
+      "group": "primary_sources",
+      "section": null,
+      "text": "**Proposed by Congress:** June 13, 1866\n**Ratified:** July 9, 1868\n**Source:** US National Archives\n**License:** Public domain"
+    },
+    {
+      "chunk_id": "14th_amendment#sections_2_5_summary",
+      "citation_id": "14th_amendment",
+      "doc_title": "Fourteenth Amendment to the United States Constitution",
+      "file": "sources/primary/02_14th_Amendment_full_text.md",
+      "group": "primary_sources",
+      "section": "Sections 2-5 — summary",
+      "text": "- **Section 2** — basis of representation in the House of Representatives. Established that any state denying the right to vote to male citizens 21+ would have its congressional representation reduced proportionally. (Never enforced; Southern states denied Black voting throughout Jim Crow with no representation reduction.)\n- **Section 3** — barred former Confederate officials who had violated their US oath from holding federal or state office without two-thirds Congressional approval. Used to bar ex-Confederates 1868-1872; later largely lifted.\n- **Section 4** — affirmed the validity of US public debt; voided Confederate war debts and rejected any claims for compensation for emancipated slaves.\n- **Section 5** — Congress empowered to enforce by appropriate legislation."
+    },
+    {
+      "chunk_id": "14th_amendment#three_operative_clauses_section_1",
+      "citation_id": "14th_amendment",
+      "doc_title": "Fourteenth Amendment to the United States Constitution",
+      "file": "sources/primary/02_14th_Amendment_full_text.md",
+      "group": "primary_sources",
+      "section": "Three operative clauses (Section 1)",
+      "text": "1. **Citizenship Clause** — birthright citizenship. Anyone born on US soil and subject to US jurisdiction is a citizen. (Established that formerly-enslaved people were US citizens, overruling *Dred Scott v. Sandford* 1857.)\n2. **Privileges or Immunities Clause** — states cannot abridge the privileges of US citizenship.\n3. **Due Process Clause** — states cannot deprive any person of life, liberty, or property without due process.\n4. **Equal Protection Clause** — states cannot deny equal protection of the laws."
+    },
+    {
+      "chunk_id": "14th_amendment#verbatim_text_section_1_the_operational_core",
+      "citation_id": "14th_amendment",
+      "doc_title": "Fourteenth Amendment to the United States Constitution",
+      "file": "sources/primary/02_14th_Amendment_full_text.md",
+      "group": "primary_sources",
+      "section": "Verbatim text — Section 1 (the operational core)",
+      "text": "All persons born or naturalized in the United States, and subject to the jurisdiction thereof, are citizens of the United States and of the State wherein they reside. No State shall make or enforce any law which shall abridge the privileges or immunities of citizens of the United States; nor shall any State deprive any person of life, liberty, or property, without due process of law; nor deny to any person within its jurisdiction the equal protection of the laws."
+    },
+    {
+      "chunk_id": "14th_amendment#where_to_read_the_original",
+      "citation_id": "14th_amendment",
+      "doc_title": "Fourteenth Amendment to the United States Constitution",
+      "file": "sources/primary/02_14th_Amendment_full_text.md",
+      "group": "primary_sources",
+      "section": "Where to read the original",
+      "text": "- US National Archives — `archives.gov/founding-docs`\n- Library of Congress\n- The opinion text in *Slaughterhouse* / *Cruikshank* / *Civil Rights Cases* / *Plessy* are all public domain via Cornell Legal Information Institute (`law.cornell.edu`)"
+    },
+    {
+      "chunk_id": "15th_amendment#cross_references_in_this_pack",
+      "citation_id": "15th_amendment",
+      "doc_title": "Fifteenth Amendment to the United States Constitution",
+      "file": "sources/primary/03_15th_Amendment_full_text.md",
+      "group": "primary_sources",
+      "section": "Cross-references in this pack",
+      "text": "- File 09 — Voting Rights Act 1965 (the federal intervention that finally enforced the 15th Amendment, after 95 years)\n- Summary 02 — *The Color of Law* for the pattern of \"facially-neutral, racially-targeted\" policy design in housing"
+    },
+    {
+      "chunk_id": "15th_amendment#mechanism_how_the_15th_amendment_was_nullified_at_state_level_1890_1965",
+      "citation_id": "15th_amendment",
+      "doc_title": "Fifteenth Amendment to the United States Constitution",
+      "file": "sources/primary/03_15th_Amendment_full_text.md",
+      "group": "primary_sources",
+      "section": "Mechanism — how the 15th Amendment was nullified at state level (1890-1965)",
+      "text": "The 15th Amendment forbade race-based voting denial. Southern states circumvented this by adopting *facially race-neutral* mechanisms that, in practice, eliminated nearly all Black voters. The mechanisms, in chronological order of adoption:\n\n### 1. Poll taxes (1890-1966)\n- A fee required to vote, typically $1-$2 in late-1800s dollars (~$30-60 today)\n- Cumulative in some states (must pay back-taxes for every year missed)\n- Disqualified poor white voters as well as Black voters; this was a feature, not a bug, since the Bourbon Democrat establishment wanted to remove the populist coalition that elected Reconstruction-era biracial Republican governments\n- Banned for federal elections by the **24th Amendment (1964)**\n- Banned for state elections by *Harper v. Virginia State Board of Elections* (1966)\n\n### 2. Literacy tests (1890-1965)\n- Required prospective voters to read and interpret passages, often arbitrarily-chosen sections of state constitutions\n- Administered by white registrars with absolute discretion\n- White voters were typically waived through; Black voters were given impossible passages\n- Famous example: Louisiana's 1964 literacy test — 30 questions, 10 minutes, one wrong answer = fail, registrar interpretation was final\n- Banned by the **Voting Rights Act of 1965**, file 09\n\n### 3. Grandfather clauses (1898-1915)\n- Exempted from poll taxes and literacy tests anyone whose grandfather had been eligible to vote before 1867\n- Since virtually all Black grandparents had been enslaved or otherwise disenfranchised before 1867, this exempted only white voters\n- Struck down in *Guinn v. United States* (1915) but effectively replaced by other mechanisms\n\n### 4. White primaries (1923-1944)\n- Democratic Party in the South ran \"private\" primaries that excluded Black voters\n- Since the South was a one-party Democratic region, the Democratic primary was the *de facto* election\n- Struck down in *Smith v. Allwright* (1944)\n\n### 5. All-white juries enforcing voter intimidation\n- Through the Klan era and beyond, Black voters faced economic retaliation, physical violence, and lynching for attempting to register\n- Federal civil rights statutes (1866, 1870, 1871) existed but were largely unenforced after Reconstruction ended\n\n### 6. Residency requirements + voter registration purges\n- Requirements like 2-year state residency, 6-month county residency, 30-day precinct residency disproportionately affected migrant Black workers\n- Periodic registration purges removed voters who had not voted in recent elections"
+    },
+    {
+      "chunk_id": "15th_amendment#preamble",
+      "citation_id": "15th_amendment",
+      "doc_title": "Fifteenth Amendment to the United States Constitution",
+      "file": "sources/primary/03_15th_Amendment_full_text.md",
+      "group": "primary_sources",
+      "section": null,
+      "text": "**Proposed by Congress:** February 26, 1869\n**Ratified:** February 3, 1870\n**Source:** US National Archives\n**License:** Public domain"
+    },
+    {
+      "chunk_id": "15th_amendment#the_arithmetic_of_disenfranchisement",
+      "citation_id": "15th_amendment",
+      "doc_title": "Fifteenth Amendment to the United States Constitution",
+      "file": "sources/primary/03_15th_Amendment_full_text.md",
+      "group": "primary_sources",
+      "section": "The arithmetic of disenfranchisement",
+      "text": "In Louisiana in 1898, ~130,000 Black voters were registered. After the 1898 state constitution introduced literacy tests, poll taxes, and grandfather clauses, by 1900 Black registered voters dropped to ~5,000. By 1904: ~1,300. By 1910: ~700.\n\nMississippi's Black registration after the 1890 constitution: ~6%. By 1955: ~5%.\n\nIn Selma, Alabama (Dallas County), 1965: ~2% of voting-age Black residents were registered.\n\nThese outcomes were the *measurable result* of policies that on their face never mentioned race."
+    },
+    {
+      "chunk_id": "15th_amendment#verbatim_text",
+      "citation_id": "15th_amendment",
+      "doc_title": "Fifteenth Amendment to the United States Constitution",
+      "file": "sources/primary/03_15th_Amendment_full_text.md",
+      "group": "primary_sources",
+      "section": "Verbatim text",
+      "text": "**Section 1.** The right of citizens of the United States to vote shall not be denied or abridged by the United States or by any State on account of race, color, or previous condition of servitude.\n\n**Section 2.** The Congress shall have power to enforce this article by appropriate legislation."
+    },
+    {
+      "chunk_id": "15th_amendment#where_to_read_the_original",
+      "citation_id": "15th_amendment",
+      "doc_title": "Fifteenth Amendment to the United States Constitution",
+      "file": "sources/primary/03_15th_Amendment_full_text.md",
+      "group": "primary_sources",
+      "section": "Where to read the original",
+      "text": "- US National Archives\n- Library of Congress\n- For Louisiana's 1964 literacy test: photocopies are widely circulated; one source is the Civil Rights Movement Veterans archive at `crmvet.org`"
+    },
+    {
+      "chunk_id": "15th_amendment#why_this_matters_as_system_design",
+      "citation_id": "15th_amendment",
+      "doc_title": "Fifteenth Amendment to the United States Constitution",
+      "file": "sources/primary/03_15th_Amendment_full_text.md",
+      "group": "primary_sources",
+      "section": "Why this matters as system design",
+      "text": "The 15th Amendment is the textbook example of how a constitutional rights guarantee can be neutralized through facially-neutral state-level mechanisms. The federal government had the legal authority to enforce throughout (Section 2 of the Amendment) but did not do so for ~95 years. The pattern — enact a barrier, the barrier disproportionately disqualifies a target population, courts uphold the barrier as race-neutral until political pressure forces a federal intervention — repeats across housing, education, and criminal-justice policy."
+    },
+    {
+      "chunk_id": "brown_v_board#brown_ii_1955_the_implementation_problem",
+      "citation_id": "brown_v_board",
+      "doc_title": "Brown v. Board of Education of Topeka (1954)",
+      "file": "sources/primary/08_Brown_v_Board_1954_decision.md",
+      "group": "primary_sources",
+      "section": "Brown II (1955) — the implementation problem",
+      "text": "A year after the original decision, the Court issued *Brown v. Board II* on the question of remedy. Its operative phrase: school districts must integrate **\"with all deliberate speed.\"**\n\nThis formulation — deliberate speed — was a compromise designed to avoid massive Southern resistance. Its practical effect was to permit a decade of stalling."
+    },
+    {
+      "chunk_id": "brown_v_board#cross_references_in_this_pack",
+      "citation_id": "brown_v_board",
+      "doc_title": "Brown v. Board of Education of Topeka (1954)",
+      "file": "sources/primary/08_Brown_v_Board_1954_decision.md",
+      "group": "primary_sources",
+      "section": "Cross-references in this pack",
+      "text": "- File 02 — 14th Amendment (the right *Brown* finally enforced)\n- File 07 — Plessy v. Ferguson (the precedent *Brown* overruled)\n- Summary 02 — *The Color of Law* (Rothstein) for how housing segregation made school segregation persistent even after *Brown*\n- Summary 05 — *From Jim Crow to Civil Rights* (Klarman) for the political and judicial dynamics that shaped *Brown*'s reception"
+    },
+    {
+      "chunk_id": "brown_v_board#preamble",
+      "citation_id": "brown_v_board",
+      "doc_title": "Brown v. Board of Education of Topeka (1954)",
+      "file": "sources/primary/08_Brown_v_Board_1954_decision.md",
+      "group": "primary_sources",
+      "section": null,
+      "text": "**Citation:** 347 U.S. 483 (1954)\n**Decided:** May 17, 1954\n**Vote:** 9-0\n**Source:** US Reports, public domain\n**License:** Public domain"
+    },
+    {
+      "chunk_id": "brown_v_board#the_companion_dc_case_bolling_v_sharpe",
+      "citation_id": "brown_v_board",
+      "doc_title": "Brown v. Board of Education of Topeka (1954)",
+      "file": "sources/primary/08_Brown_v_Board_1954_decision.md",
+      "group": "primary_sources",
+      "section": "The companion DC case — Bolling v. Sharpe",
+      "text": "Because the 14th Amendment applies only to state action, segregation in DC public schools (a federal jurisdiction) was challenged under the 5th Amendment's Due Process Clause. The Court held unanimously that segregation in DC schools also violated the Constitution, by reading equal protection into 5th Amendment due process — sometimes called \"reverse incorporation.\""
+    },
+    {
+      "chunk_id": "brown_v_board#the_court_s_holding",
+      "citation_id": "brown_v_board",
+      "doc_title": "Brown v. Board of Education of Topeka (1954)",
+      "file": "sources/primary/08_Brown_v_Board_1954_decision.md",
+      "group": "primary_sources",
+      "section": "The Court's holding",
+      "text": "**Yes — segregation on the basis of race in public schools violates the Equal Protection Clause of the 14th Amendment, regardless of the equality of physical facilities.**\n\nChief Justice Earl Warren delivered the opinion for a unanimous Court.\n\n### Key passages\n\n> \"We come then to the question presented: Does segregation of children in public schools solely on the basis of race, even though the physical facilities and other 'tangible' factors may be equal, deprive the children of the minority group of equal educational opportunities? **We believe that it does.**\"\n\n> \"To separate them from others of similar age and qualifications solely because of their race generates a feeling of inferiority as to their status in the community that may affect their hearts and minds in a way unlikely ever to be undone.\"\n\n> \"Segregation of white and colored children in public schools has a detrimental effect upon the colored children. The impact is greater when it has the sanction of the law... A sense of inferiority affects the motivation of a child to learn.\"\n\n> \"We conclude that, in the field of public education, the doctrine of 'separate but equal' has no place. Separate educational facilities are inherently unequal. Therefore, we hold that the plaintiffs and others similarly situated for whom the actions have been brought are, by reason of the segregation complained of, deprived of the equal protection of the laws guaranteed by the Fourteenth Amendment.\"\n\nThe Court cited social science research, including the \"doll studies\" by psychologists Kenneth and Mamie Clark, which had found that Black children given white and Black dolls consistently rated the white dolls more positively."
+    },
+    {
+      "chunk_id": "brown_v_board#the_legal_question",
+      "citation_id": "brown_v_board",
+      "doc_title": "Brown v. Board of Education of Topeka (1954)",
+      "file": "sources/primary/08_Brown_v_Board_1954_decision.md",
+      "group": "primary_sources",
+      "section": "The legal question",
+      "text": "> \"Does segregation of children in public schools solely on the basis of race, even though the physical facilities and other 'tangible' factors may be equal, deprive the children of the minority group of equal educational opportunities?\""
+    },
+    {
+      "chunk_id": "brown_v_board#what_happened_after_the_legal_victory",
+      "citation_id": "brown_v_board",
+      "doc_title": "Brown v. Board of Education of Topeka (1954)",
+      "file": "sources/primary/08_Brown_v_Board_1954_decision.md",
+      "group": "primary_sources",
+      "section": "What happened after the legal victory",
+      "text": "By the late 1980s, Southern public schools had reached their highest level of integration. Beginning in the 1990s, federal courts began releasing districts from desegregation oversight. By the 2010s, school segregation by race was at or near *Plessy*-era levels in many large metropolitan areas, driven by housing patterns (file 12, Summary 02) and the proliferation of charter and private schools.\n\nThe legal precedent of *Brown* remains intact; the on-the-ground reality has substantially regressed."
+    },
+    {
+      "chunk_id": "brown_v_board#what_massive_resistance_looked_like_1954_1969",
+      "citation_id": "brown_v_board",
+      "doc_title": "Brown v. Board of Education of Topeka (1954)",
+      "file": "sources/primary/08_Brown_v_Board_1954_decision.md",
+      "group": "primary_sources",
+      "section": "What \"Massive Resistance\" looked like (1954-1969)",
+      "text": "- **Virginia's \"Massive Resistance\"** — state law requiring closure of any public school that desegregated; some counties (Prince Edward County) closed all public schools rather than integrate, 1959-1964\n- **Citizens' Councils** (\"white Citizens' Councils\") — middle-class organizations, often led by clergy and business leaders, organized boycotts and harassment campaigns against Black families and white desegregation supporters\n- **Tuition grants and \"freedom of choice\"** — state programs that funded white students to attend private \"segregation academies\"\n- **Pupil placement laws** — administrative procedures used to assign Black students to Black schools regardless of geographic proximity\n- **Federal court orders** — required, district by district, to compel desegregation; many districts did not begin desegregating in earnest until 1968-1972, two decades after *Brown*\n- **Little Rock Nine (1957)** — Arkansas Governor Orval Faubus deployed the National Guard to block Black students; President Eisenhower federalized the Arkansas National Guard and sent the 101st Airborne to escort the students\n- **University desegregation by federal force** — University of Mississippi (1962, James Meredith), University of Alabama (1963, \"Stand in the Schoolhouse Door\")\n- **By 1964** — only ~2% of Black children in the South attended desegregated schools; meaningful desegregation came primarily after the **Civil Rights Act of 1964** (which authorized HEW to withhold federal funds from segregated districts) and **Green v. County School Board (1968)** (which required affirmative integration plans, replacing \"deliberate speed\" with \"now\")"
+    },
+    {
+      "chunk_id": "brown_v_board#what_was_at_issue",
+      "citation_id": "brown_v_board",
+      "doc_title": "Brown v. Board of Education of Topeka (1954)",
+      "file": "sources/primary/08_Brown_v_Board_1954_decision.md",
+      "group": "primary_sources",
+      "section": "What was at issue",
+      "text": "A consolidation of five separate cases challenging racial segregation in public schools, brought by the NAACP Legal Defense Fund under chief counsel Thurgood Marshall:\n\n- *Brown v. Board of Education* (Topeka, Kansas)\n- *Briggs v. Elliott* (Clarendon County, South Carolina)\n- *Davis v. County School Board* (Prince Edward County, Virginia)\n- *Bolling v. Sharpe* (District of Columbia — separate decision under the 5th Amendment because the 14th doesn't apply to federal action)\n- *Gebhart v. Belton* (Delaware)\n\nEach challenged whether segregated public schools, even where physically equal, deprived Black children of equal protection under the 14th Amendment."
+    },
+    {
+      "chunk_id": "brown_v_board#where_to_read_the_original",
+      "citation_id": "brown_v_board",
+      "doc_title": "Brown v. Board of Education of Topeka (1954)",
+      "file": "sources/primary/08_Brown_v_Board_1954_decision.md",
+      "group": "primary_sources",
+      "section": "Where to read the original",
+      "text": "- Cornell Legal Information Institute — `law.cornell.edu/supremecourt/text/347/483`\n- The full Brown briefing record is at the National Archives\n- *Simple Justice* by Richard Kluger (1976) — the definitive history of the case and the litigation strategy"
+    },
+    {
+      "chunk_id": "brown_v_board#why_this_matters_as_system_design",
+      "citation_id": "brown_v_board",
+      "doc_title": "Brown v. Board of Education of Topeka (1954)",
+      "file": "sources/primary/08_Brown_v_Board_1954_decision.md",
+      "group": "primary_sources",
+      "section": "Why this matters as system design",
+      "text": "*Brown* established that constitutional equality cannot be satisfied by formally-equal-but-separate facilities. The implementation history demonstrated that legal precedent alone, without sustained executive and legislative enforcement, produces minimal real change in racially-organized institutions. The 14-year gap between *Brown I* (1954) and meaningful enforcement (Civil Rights Act of 1964 + *Green* 1968) is the same lesson as the 88-year gap between the 15th Amendment (1870) and the Voting Rights Act (1965): rights without enforcement are paper."
+    },
+    {
+      "chunk_id": "compromise_of_1877#cross_references_in_this_pack",
+      "citation_id": "compromise_of_1877",
+      "doc_title": "The Compromise of 1877: How Reconstruction Ended",
+      "file": "sources/primary/05_Compromise_of_1877_timeline.md",
+      "group": "primary_sources",
+      "section": "Cross-references in this pack",
+      "text": "- File 02 — 14th Amendment (the rights formally protected, but not enforced post-1877)\n- File 03 — 15th Amendment (same)\n- File 06 — Mississippi Black Codes 1865 (the early model of post-Reconstruction state-level circumvention)\n- File 09 — Voting Rights Act 1965 (the federal re-engagement, 88 years after withdrawal)"
+    },
+    {
+      "chunk_id": "compromise_of_1877#preamble",
+      "citation_id": "compromise_of_1877",
+      "doc_title": "The Compromise of 1877: How Reconstruction Ended",
+      "file": "sources/primary/05_Compromise_of_1877_timeline.md",
+      "group": "primary_sources",
+      "section": null,
+      "text": "**Period:** November 1876 - March 1877\n**Source:** Congressional record, contemporaneous newspapers, historians' reconstructions (no single signed document — \"the Compromise\" is the bundle of agreements)\n**License:** Public domain (US government records, public-domain news of the era)"
+    },
+    {
+      "chunk_id": "compromise_of_1877#the_mechanism_that_mattered",
+      "citation_id": "compromise_of_1877",
+      "doc_title": "The Compromise of 1877: How Reconstruction Ended",
+      "file": "sources/primary/05_Compromise_of_1877_timeline.md",
+      "group": "primary_sources",
+      "section": "The mechanism that mattered",
+      "text": "By withdrawing federal troops, the compromise removed the only enforcement mechanism for the 13th, 14th, and 15th Amendments at the state level in the South. Within years:\n\n- Most Reconstruction-era state governments are replaced by Democratic \"Redeemer\" administrations\n- Black officeholders are systematically removed (or in some cases killed; see the Wilmington massacre, 1898)\n- Black voting drops 80-95% across the former Confederacy by 1900\n- State legislatures pass increasingly restrictive segregation laws (the Jim Crow system)\n- Federal civil-rights enforcement under the 1866, 1870, and 1871 Civil Rights Acts collapses"
+    },
+    {
+      "chunk_id": "compromise_of_1877#timeline",
+      "citation_id": "compromise_of_1877",
+      "doc_title": "The Compromise of 1877: How Reconstruction Ended",
+      "file": "sources/primary/05_Compromise_of_1877_timeline.md",
+      "group": "primary_sources",
+      "section": "Timeline",
+      "text": "### November 7, 1876 — Election Day\n- **Samuel J. Tilden** (Democrat, NY governor) wins the popular vote by ~250,000 votes\n- Tilden has 184 electoral votes; needs 185 to win\n- **Rutherford B. Hayes** (Republican, OH governor) has 165 electoral votes\n- 20 electoral votes are disputed: 19 from Florida, Louisiana, and South Carolina (the only Southern states still under Reconstruction-era Republican governments) and 1 from Oregon (a technicality)\n\n### November 1876 - January 1877 — Disputed returns\n- Each disputed state submits two sets of electoral returns: one Republican, one Democrat\n- Both parties claim victory\n- Crisis: no constitutional procedure exists for resolving competing state returns\n\n### January 29, 1877 — Electoral Commission established\n- Congress creates a 15-member commission: 5 senators, 5 representatives, 5 Supreme Court justices\n- Composition: 7 Democrats, 7 Republicans, 1 nominally-independent Republican (Justice Joseph P. Bradley)\n- Commission is the deciding body for all 20 disputed votes\n\n### February 1 - March 2, 1877 — Commission rules 8-7 for Hayes on every disputed vote\n- Justice Bradley votes with the Republican bloc on every single contested issue\n- Final electoral count: Hayes 185, Tilden 184\n- House Democrats threaten to filibuster certification\n\n### Late February 1877 — The \"Wormley House\" negotiations\n- Named after the Black-owned Wormley House Hotel in Washington DC where some meetings occurred\n- Northern Republican operatives negotiate directly with Southern Democratic leaders\n- Negotiated terms (no signed document; \"understandings\" only):\n  1. Republican Hayes gets the presidency\n  2. **Federal troops withdrawn from Florida, Louisiana, and South Carolina** — the last three Southern states still occupied\n  3. **Federal patronage jobs** in the South awarded to Democrats\n  4. **Federal subsidies for a Southern transcontinental railroad** (Texas & Pacific Railway, never built as planned)\n  5. **A Southerner appointed to the Cabinet** (David M. Key, TN, became Postmaster General)\n  6. End of federal Reconstruction-era enforcement of the 14th and 15th Amendments\n\n### March 2, 1877 — Congressional certification\n- House Democrats end their filibuster\n- Hayes is certified President\n\n### March 3, 1877 — Hayes is sworn in privately (Sunday inauguration; public ceremony March 5)\n\n### April 10, 1877 — Federal troops withdrawn from Louisiana\n### April 24, 1877 — Federal troops withdrawn from South Carolina\n- Republican governments in Florida (already dissolved Jan), Louisiana, and South Carolina collapse within weeks\n- Democratic \"Redeemer\" governments take power across the entire South"
+    },
+    {
+      "chunk_id": "compromise_of_1877#what_it_was",
+      "citation_id": "compromise_of_1877",
+      "doc_title": "The Compromise of 1877: How Reconstruction Ended",
+      "file": "sources/primary/05_Compromise_of_1877_timeline.md",
+      "group": "primary_sources",
+      "section": "What it was",
+      "text": "A negotiated political settlement between Northern Republicans and Southern Democrats that resolved the disputed 1876 presidential election. The Republican candidate Rutherford B. Hayes was awarded the presidency despite trailing in the popular vote, in exchange for the withdrawal of remaining federal troops from the last three Reconstruction-era Southern states. The compromise effectively ended Reconstruction."
+    },
+    {
+      "chunk_id": "compromise_of_1877#where_to_read_more",
+      "citation_id": "compromise_of_1877",
+      "doc_title": "The Compromise of 1877: How Reconstruction Ended",
+      "file": "sources/primary/05_Compromise_of_1877_timeline.md",
+      "group": "primary_sources",
+      "section": "Where to read more",
+      "text": "- *Reconstruction: America's Unfinished Revolution, 1863-1877* by Eric Foner (1988) — the definitive scholarly account\n- *Reunion and Reaction: The Compromise of 1877 and the End of Reconstruction* by C. Vann Woodward (1951)\n- The *Congressional Record* of the Electoral Commission proceedings (publicly available, US Senate)\n- David M. Key's correspondence and Hayes's diaries (published by Hayes Presidential Library)"
+    },
+    {
+      "chunk_id": "compromise_of_1877#why_this_matters_as_system_design",
+      "citation_id": "compromise_of_1877",
+      "doc_title": "The Compromise of 1877: How Reconstruction Ended",
+      "file": "sources/primary/05_Compromise_of_1877_timeline.md",
+      "group": "primary_sources",
+      "section": "Why this matters as system design",
+      "text": "The Compromise of 1877 demonstrates that constitutional rights without enforcement are paper. The 13th, 14th, and 15th Amendments remained law throughout Jim Crow. The amendments did not protect against Jim Crow because federal enforcement was withdrawn as a deliberate political choice, not because the law was unclear.\n\nThe same dynamic — withdrawing enforcement while leaving the law on the books — appears in modern voting-rights enforcement after *Shelby County v. Holder* (2013) struck down VRA preclearance, and in fair-housing enforcement after the 1970s when HUD enforcement budgets were cut."
+    },
+    {
+      "chunk_id": "freedmens_bureau_act_1865#authorized_scope_of_operations_per_the_1865_act",
+      "citation_id": "freedmens_bureau_act_1865",
+      "doc_title": "Bureau of Refugees, Freedmen, and Abandoned Lands (\"Freedmen's Bureau\")",
+      "file": "sources/primary/04_Freedmens_Bureau_Act_1865.md",
+      "group": "primary_sources",
+      "section": "Authorized scope of operations (per the 1865 Act)",
+      "text": "1. **Provisions and aid** — food, clothing, shelter for refugees and freedmen\n2. **Land redistribution** — initially authorized to lease or sell up to 40 acres of \"abandoned lands\" (Confederate-owned land seized during the war) to freedmen at favorable terms\n3. **Education** — established schools for freedmen and their children; opened ~3,000 schools\n4. **Labor contracts** — supervised wage-labor agreements between freedmen and white landowners\n5. **Legal aid** — operated freedmen's courts to adjudicate disputes between freedmen and white residents"
+    },
+    {
+      "chunk_id": "freedmens_bureau_act_1865#bureau_achievements_1865_1872",
+      "citation_id": "freedmens_bureau_act_1865",
+      "doc_title": "Bureau of Refugees, Freedmen, and Abandoned Lands (\"Freedmen's Bureau\")",
+      "file": "sources/primary/04_Freedmens_Bureau_Act_1865.md",
+      "group": "primary_sources",
+      "section": "Bureau achievements (1865-1872)",
+      "text": "- Distributed 21 million rations\n- Established 4,329 schools serving 247,000 students\n- Founded or supported what became Howard University, Hampton University, Fisk University, Atlanta University, and Storer College\n- Documented ~50,000 marriages of formerly-enslaved couples (formal marriages had been legally impossible under slavery)\n- Mediated thousands of labor contracts"
+    },
+    {
+      "chunk_id": "freedmens_bureau_act_1865#bureau_limitations",
+      "citation_id": "freedmens_bureau_act_1865",
+      "doc_title": "Bureau of Refugees, Freedmen, and Abandoned Lands (\"Freedmen's Bureau\")",
+      "file": "sources/primary/04_Freedmens_Bureau_Act_1865.md",
+      "group": "primary_sources",
+      "section": "Bureau limitations",
+      "text": "- Always understaffed: never more than 900 agents covering an area larger than France with a target population of 4 million\n- Reliance on military personnel meant Bureau presence shrank as Union troops were withdrawn from the South\n- Local resistance ranged from non-cooperation to assassination of Bureau agents\n- Federal funding was repeatedly cut by Democrats in Congress; Bureau had been disbanded by 1872"
+    },
+    {
+      "chunk_id": "freedmens_bureau_act_1865#cross_references_in_this_pack",
+      "citation_id": "freedmens_bureau_act_1865",
+      "doc_title": "Bureau of Refugees, Freedmen, and Abandoned Lands (\"Freedmen's Bureau\")",
+      "file": "sources/primary/04_Freedmens_Bureau_Act_1865.md",
+      "group": "primary_sources",
+      "section": "Cross-references in this pack",
+      "text": "- File 05 — Compromise of 1877 (the formal end of Reconstruction)\n- File 06 — Mississippi Black Codes 1865 (state-level pushback that began even while the Bureau operated)\n- Summary 04 — *The Warmth of Other Suns* (Isabel Wilkerson) for the population-scale consequences of the failure of land redistribution"
+    },
+    {
+      "chunk_id": "freedmens_bureau_act_1865#preamble",
+      "citation_id": "freedmens_bureau_act_1865",
+      "doc_title": "Bureau of Refugees, Freedmen, and Abandoned Lands (\"Freedmen's Bureau\")",
+      "file": "sources/primary/04_Freedmens_Bureau_Act_1865.md",
+      "group": "primary_sources",
+      "section": null,
+      "text": "**Established:** March 3, 1865 (Freedmen's Bureau Act)\n**Renewed:** July 16, 1866 (over President Andrew Johnson's veto)\n**Disbanded:** July 1872\n**Source:** US Statutes at Large, 13th Congress, 38th Cong. ch. 90, 13 Stat. 507\n**License:** Public domain"
+    },
+    {
+      "chunk_id": "freedmens_bureau_act_1865#the_land_redistribution_promise_that_was_withdrawn",
+      "citation_id": "freedmens_bureau_act_1865",
+      "doc_title": "Bureau of Refugees, Freedmen, and Abandoned Lands (\"Freedmen's Bureau\")",
+      "file": "sources/primary/04_Freedmens_Bureau_Act_1865.md",
+      "group": "primary_sources",
+      "section": "The land-redistribution promise that was withdrawn",
+      "text": "In January 1865, General William T. Sherman issued **Special Field Orders, No. 15** — setting aside coastal land in South Carolina, Georgia, and northern Florida for exclusive Black settlement. Each family was promised 40 acres; loaned army mules where available — the origin of \"40 acres and a mule.\" About 40,000 freedmen settled on this land in 1865.\n\nAfter Lincoln's assassination, President Andrew Johnson issued pardons to former Confederates that restored their pre-war land titles. Beginning in summer 1865, Johnson ordered the Bureau to evict freedmen settlers and return the land to its Confederate-era owners. By late 1866, virtually all of Sherman's Field Order 15 land had been returned.\n\nThe ~$50 billion (in modern dollars) wealth transfer that 40 acres + mule would have represented to Black families never occurred. The federal government instead transferred enforcement of ex-Confederate land titles back to local courts, where Black testimony was generally not allowed against white claimants."
+    },
+    {
+      "chunk_id": "freedmens_bureau_act_1865#what_the_bureau_was",
+      "citation_id": "freedmens_bureau_act_1865",
+      "doc_title": "Bureau of Refugees, Freedmen, and Abandoned Lands (\"Freedmen's Bureau\")",
+      "file": "sources/primary/04_Freedmens_Bureau_Act_1865.md",
+      "group": "primary_sources",
+      "section": "What the Bureau was",
+      "text": "A federal agency, housed in the Department of War, charged with helping ~4 million formerly-enslaved people transition to free life. Operated in the former Confederate states, plus border states and Washington DC.\n\nHeaded by Major General Oliver Otis Howard (1830-1909), a Union general from Maine. Howard University in DC is named after him."
+    },
+    {
+      "chunk_id": "freedmens_bureau_act_1865#where_to_read_more",
+      "citation_id": "freedmens_bureau_act_1865",
+      "doc_title": "Bureau of Refugees, Freedmen, and Abandoned Lands (\"Freedmen's Bureau\")",
+      "file": "sources/primary/04_Freedmens_Bureau_Act_1865.md",
+      "group": "primary_sources",
+      "section": "Where to read more",
+      "text": "- The Freedmen's Bureau Online Records — `freedmensbureau.com` (digitized records)\n- The National Archives Freedmen's Bureau Records\n- *Forever Free: The Story of Emancipation and Reconstruction* by Eric Foner (2005)\n- *Reconstruction: America's Unfinished Revolution, 1863-1877* by Eric Foner (1988)"
+    },
+    {
+      "chunk_id": "freedmens_bureau_act_1865#why_this_matters_as_system_design",
+      "citation_id": "freedmens_bureau_act_1865",
+      "doc_title": "Bureau of Refugees, Freedmen, and Abandoned Lands (\"Freedmen's Bureau\")",
+      "file": "sources/primary/04_Freedmens_Bureau_Act_1865.md",
+      "group": "primary_sources",
+      "section": "Why this matters as system design",
+      "text": "The Bureau represents the only large-scale federal effort during Reconstruction to materially redistribute resources to formerly-enslaved people. It was deliberately weakened (staffing, funding, authorization scope) and then dismantled. The land redistribution was rescinded within months of being granted. The schools survived because they became rooted in local Black communities; the labor contract supervision and legal aid did not survive the Bureau's dissolution.\n\nThe pattern — federal commitment, immediate retrenchment, withdrawal — repeats throughout US racial policy: post-Civil War (1865-1877), post-WWI (the 1919-1921 race massacres after Black veterans returned), post-WWII (the GI Bill's racial exclusions), post-civil-rights (Reagan-era Voting Rights Act enforcement collapse)."
+    },
+    {
+      "chunk_id": "holc_grading_codes_1937#background",
+      "citation_id": "holc_grading_codes_1937",
+      "doc_title": "HOLC Residential Security Map Grading Codes (1937)",
+      "file": "sources/primary/12_HOLC_redlining_map_codes_1937.md",
+      "group": "primary_sources",
+      "section": "Background",
+      "text": "The **Home Owners' Loan Corporation (HOLC)** was a federal agency established in 1933 (under the New Deal) to refinance home mortgages of Americans at risk of default during the Great Depression. By 1936, HOLC had refinanced ~1 million mortgages.\n\nTo inform its underwriting decisions and the underwriting decisions of private lenders, HOLC produced **Residential Security Maps** for ~239 cities. These maps graded urban neighborhoods on a four-tier scale (A-D) based on assessed mortgage risk, with each grade color-coded:\n\n- **A — \"First grade\" / \"Best\"** — green\n- **B — \"Second grade\" / \"Still desirable\"** — blue\n- **C — \"Third grade\" / \"Definitely declining\"** — yellow\n- **D — \"Fourth grade\" / \"Hazardous\"** — **red**\n\nThe \"redlined\" neighborhoods — graded D, colored red on the official maps — were considered too risky for federal loan refinancing or private lending. The grading was made by HOLC field agents using a standardized **Area Description Sheet** for each neighborhood."
+    },
+    {
+      "chunk_id": "holc_grading_codes_1937#cross_references_in_this_pack",
+      "citation_id": "holc_grading_codes_1937",
+      "doc_title": "HOLC Residential Security Map Grading Codes (1937)",
+      "file": "sources/primary/12_HOLC_redlining_map_codes_1937.md",
+      "group": "primary_sources",
+      "section": "Cross-references in this pack",
+      "text": "- File 13 — FHA Underwriting Manual 1936 excerpts (the parallel/successor federal mechanism)\n- File 10 — Fair Housing Act 1968 (the federal repudiation, ineffective at undoing the accumulated effects)\n- Summary 02 — *The Color of Law* (Rothstein) for the full architectural account"
+    },
+    {
+      "chunk_id": "holc_grading_codes_1937#direct_effects_1934_1968",
+      "citation_id": "holc_grading_codes_1937",
+      "doc_title": "HOLC Residential Security Map Grading Codes (1937)",
+      "file": "sources/primary/12_HOLC_redlining_map_codes_1937.md",
+      "group": "primary_sources",
+      "section": "Direct effects (1934-1968)",
+      "text": "HOLC and its successor practices affected:\n\n- **Mortgage lending** — private banks adopted the HOLC color codes; redlined areas received virtually no private mortgage lending for decades\n- **FHA insurance** — the Federal Housing Administration (created 1934) used parallel underwriting criteria (see file 13); FHA-insured loans went almost entirely to white, suburban borrowers\n- **VA loans** — the GI Bill's home loan guarantees (1944) were administered through the same FHA underwriting framework, restricting the post-war suburban housing wealth boom to white veterans\n- **Property values** — graded D neighborhoods experienced sustained property-value depression; homes purchased there appreciated at a fraction of homes in graded A or B neighborhoods, depriving Black homeowners of the inter-generational wealth-building that white homeowners experienced"
+    },
+    {
+      "chunk_id": "holc_grading_codes_1937#preamble",
+      "citation_id": "holc_grading_codes_1937",
+      "doc_title": "HOLC Residential Security Map Grading Codes (1937)",
+      "file": "sources/primary/12_HOLC_redlining_map_codes_1937.md",
+      "group": "primary_sources",
+      "section": null,
+      "text": "**Source:** Home Owners' Loan Corporation, *Residential Security Map Manual*, 1937\n**Repository:** Records of the Home Owners' Loan Corporation, RG 195, US National Archives\n**Digitized maps:** University of Richmond, *Mapping Inequality* — `dsl.richmond.edu/panorama/redlining`\n**License:** Public domain (US federal agency work product)"
+    },
+    {
+      "chunk_id": "holc_grading_codes_1937#quantified_effects",
+      "citation_id": "holc_grading_codes_1937",
+      "doc_title": "HOLC Residential Security Map Grading Codes (1937)",
+      "file": "sources/primary/12_HOLC_redlining_map_codes_1937.md",
+      "group": "primary_sources",
+      "section": "Quantified effects",
+      "text": "Studies from 2010s and 2020s have measured the persistent effects of 1937-era HOLC grading on present-day outcomes:\n\n- **Federal Reserve Bank of Chicago (2018, Aaronson, Hartley, and Mazumder)** — found that HOLC grading caused a ~5% decline in homeownership rates in graded-D areas, an effect that persisted through the 2010s\n- **Federal Reserve Bank of San Francisco (2020, Krimmel)** — found that HOLC graded-D areas had ~$300,000 lower median home values than otherwise-similar graded-C areas in 2010-2019 data, and ~30% lower owner-occupancy rates\n- **EPA / NIH studies** — graded-D areas have measurably lower tree canopy, higher heat-island temperatures, higher exposure to environmental contamination, and worse health outcomes than graded-A areas in the same metro areas, persisting through the 2020s\n- **Brookings Institution (2018)** — homes in majority-Black neighborhoods are appraised, on average, ~23% lower than otherwise-similar homes in majority-white neighborhoods\n\nThe 1937 federal map continued to shape physical, economic, and health geography of US cities into the 2020s, despite federal redlining being formally illegal since 1968 (see file 10)."
+    },
+    {
+      "chunk_id": "holc_grading_codes_1937#race_as_the_operative_criterion_with_receipts",
+      "citation_id": "holc_grading_codes_1937",
+      "doc_title": "HOLC Residential Security Map Grading Codes (1937)",
+      "file": "sources/primary/12_HOLC_redlining_map_codes_1937.md",
+      "group": "primary_sources",
+      "section": "Race as the operative criterion (with receipts)",
+      "text": "While the manual used the language of \"homogeneity\" and \"infiltration,\" the surviving Area Description Sheets in National Archives records make the operative role of race explicit. Examples from publicly digitized HOLC records:\n\n- **Atlanta, GA — Area D-7** (graded D): *\"Negro concentration. Inhabitants entirely Negro.\"*\n- **Brooklyn, NY — Area D-12** (graded D): *\"Negro infiltration of which there is some evidence.\"*\n- **Los Angeles, CA — Area D-52** (graded D, in Watts): *\"Detrimental influences include the presence of Mexicans, Negroes, and other ethnic groups.\"*\n- **Oakland, CA — Area C-9** (graded C, downgraded toward D): *\"Slow but evident infiltration of Negroes from areas to the south.\"*\n- **Detroit, MI — Area C-23** (graded C): *\"This area is rapidly being taken over by colored people. Threat of further infiltration is imminent.\"*\n\nThese quotations are from the digitized records at the University of Richmond's *Mapping Inequality* project, which has photographed and transcribed virtually every surviving HOLC Area Description Sheet.\n\nThe pattern: nonwhite presence, even at low percentages, was sufficient to grade an area C or D. White ethnic presence (Italian, Polish, Jewish, Irish in some periods) was sufficient to grade C or D in some cities. Native-born Anglo-Protestant homogeneity was the criterion for grade A."
+    },
+    {
+      "chunk_id": "holc_grading_codes_1937#verbatim_grading_code_text_from_the_manual",
+      "citation_id": "holc_grading_codes_1937",
+      "doc_title": "HOLC Residential Security Map Grading Codes (1937)",
+      "file": "sources/primary/12_HOLC_redlining_map_codes_1937.md",
+      "group": "primary_sources",
+      "section": "Verbatim grading-code text from the manual",
+      "text": "The 1937 *Residential Security Map Manual* defined each grade. The original text is in the National Archives RG 195 records. Representative phrasing from the manual:\n\n### Grade A (\"First Grade\")\n> \"The areas which are 'hot spots'... are not yet fully built up. In nearly all instances, they are the new, well planned sections of the city, and almost synonymous with the areas where good mortgage lenders with available funds are willing to make their maximum loans... They are homogeneous; in demand as residential locations in 'good times' or 'bad'; hence on the up-grade.\"\n\nOperative criterion: **homogeneous** populations, defined as native-born white American families of professional/managerial class.\n\n### Grade B (\"Second Grade\")\n> \"Areas... [that] still enjoy good demand... they have reached their peak, but seem likely to remain stable for many years.\"\n\n### Grade C (\"Third Grade\")\n> \"Areas in transition... characterized by age, obsolescence, and change of style; expiring restrictions or lack of them; **infiltration of a lower grade population**; the presence of influences which increase sales resistance such as inadequate transportation, insufficient utilities, perhaps heavy tax burdens, poor maintenance of homes, etc.\"\n\nThe \"infiltration of a lower grade population\" phrase was federal policy language.\n\n### Grade D (\"Fourth Grade\")\n> \"Areas in which the things that are now taking place in the C areas have already happened... [and] characterized by detrimental influences in a pronounced degree, undesirable population or an infiltration of it. Low percentage of home ownership, very poor maintenance and often vandalism prevail. Some mortgage lenders may continue to make loans in these areas as proper salvage measures, but the lending fraternity, in general, refrains from making loans in these areas.\""
+    },
+    {
+      "chunk_id": "holc_grading_codes_1937#what_was_on_the_area_description_sheet",
+      "citation_id": "holc_grading_codes_1937",
+      "doc_title": "HOLC Residential Security Map Grading Codes (1937)",
+      "file": "sources/primary/12_HOLC_redlining_map_codes_1937.md",
+      "group": "primary_sources",
+      "section": "What was on the Area Description Sheet",
+      "text": "The HOLC field agent completed a form for each neighborhood with categories including:\n\n1. **Population characteristics**\n   - Class and occupation\n   - Foreign-born families (specifying nationalities present)\n   - Negro families (number and percentage)\n   - **Infiltration of** — *the field name on the form* — listed groups whose presence was considered a downgrading factor\n   - Relief families (i.e., welfare recipients)\n\n2. **Buildings**\n   - Type, age, repair, occupancy, ownership rates\n\n3. **Sales and rental** demand\n\n4. **Mortgage funds** availability\n\n5. **Clarifying remarks**"
+    },
+    {
+      "chunk_id": "holc_grading_codes_1937#where_to_read_the_original",
+      "citation_id": "holc_grading_codes_1937",
+      "doc_title": "HOLC Residential Security Map Grading Codes (1937)",
+      "file": "sources/primary/12_HOLC_redlining_map_codes_1937.md",
+      "group": "primary_sources",
+      "section": "Where to read the original",
+      "text": "- *Mapping Inequality: Redlining in New Deal America* — `dsl.richmond.edu/panorama/redlining` (the digitized maps and Area Description Sheets, free, open access)\n- National Archives RG 195 — Records of the Home Owners' Loan Corporation\n- *The Color of Law* by Richard Rothstein (2017) — book-length account synthesizing the evidence (see Summary 02 in this pack)"
+    },
+    {
+      "chunk_id": "holc_grading_codes_1937#why_this_matters_as_system_design",
+      "citation_id": "holc_grading_codes_1937",
+      "doc_title": "HOLC Residential Security Map Grading Codes (1937)",
+      "file": "sources/primary/12_HOLC_redlining_map_codes_1937.md",
+      "group": "primary_sources",
+      "section": "Why this matters as system design",
+      "text": "HOLC redlining is the federal proof case that:\n\n1. A federal agency designed and deployed a racial classification system in housing finance\n2. The classification was implemented in writing, in federal records, in maps that survive\n3. The classification was adopted by private industry as standard practice\n4. The classification was the operating mechanism behind subsequent FHA, VA, and mortgage industry decisions\n5. The classification's effects were measurable in housing wealth, environmental outcomes, and health, decades after it was formally repudiated\n\nThis is not folk knowledge or community memory. This is in the National Archives. It is reproducible, mappable, and available to anyone with internet access via the *Mapping Inequality* project.\n\nAnyone arguing that residential segregation in American cities is a private-sector phenomenon, or a result of \"individual preferences,\" is contradicting the documented federal record."
+    },
+    {
+      "chunk_id": "mississippi_black_codes#cross_references_in_this_pack",
+      "citation_id": "mississippi_black_codes",
+      "doc_title": "Mississippi Black Codes (1865) — Structure and Mechanism",
+      "file": "sources/primary/06_Black_Codes_Mississippi_1865.md",
+      "group": "primary_sources",
+      "section": "Cross-references in this pack",
+      "text": "- File 01 — 13th Amendment (the exception clause that made Black Code enforcement legally feasible)\n- File 04 — Freedmen's Bureau (the federal counter-mechanism, partially effective during Reconstruction)\n- File 05 — Compromise of 1877 (the federal withdrawal that allowed the Codes' successor regimes to flourish)\n- Summary 01 — *The New Jim Crow* for the modern continuity argument"
+    },
+    {
+      "chunk_id": "mississippi_black_codes#federal_response",
+      "citation_id": "mississippi_black_codes",
+      "doc_title": "Mississippi Black Codes (1865) — Structure and Mechanism",
+      "file": "sources/primary/06_Black_Codes_Mississippi_1865.md",
+      "group": "primary_sources",
+      "section": "Federal response",
+      "text": "Within months, Republican Congress moved to nullify the Black Codes:\n\n- **Civil Rights Act of 1866** (April 9, 1866) — declared all persons born in the US (except untaxed Indians) to be citizens with equal rights to make contracts, sue, give evidence, own property. Passed over President Andrew Johnson's veto.\n- **Fourteenth Amendment** (June 1866 / ratified 1868) — constitutionalized the Civil Rights Act's protections so that future Congresses could not repeal them by simple majority. (See file 02.)\n- **Reconstruction Acts** (1867) — placed the South under military government; required new state constitutions guaranteeing Black male suffrage as a condition for re-admission to the Union.\n- **Freedmen's Bureau renewal** (July 1866, also over Johnson's veto) — extended Bureau enforcement of the new civil rights provisions.\n\nThese federal interventions effectively suspended Black Code enforcement during the most active years of Reconstruction (1867-1877). After the Compromise of 1877 (file 05), most of the same legal architecture re-emerged in slightly different statutory clothing — vagrancy laws, \"enticement\" laws prohibiting employers from hiring workers under contract elsewhere, \"false pretenses\" laws criminalizing breach of labor contract."
+    },
+    {
+      "chunk_id": "mississippi_black_codes#preamble",
+      "citation_id": "mississippi_black_codes",
+      "doc_title": "Mississippi Black Codes (1865) — Structure and Mechanism",
+      "file": "sources/primary/06_Black_Codes_Mississippi_1865.md",
+      "group": "primary_sources",
+      "section": null,
+      "text": "**Enacted:** November 1865 (within months of the 13th Amendment's ratification)\n**Source:** Mississippi General Laws, 1865 session\n**License:** Public domain (state legislative records)"
+    },
+    {
+      "chunk_id": "mississippi_black_codes#the_four_core_mechanisms",
+      "citation_id": "mississippi_black_codes",
+      "doc_title": "Mississippi Black Codes (1865) — Structure and Mechanism",
+      "file": "sources/primary/06_Black_Codes_Mississippi_1865.md",
+      "group": "primary_sources",
+      "section": "The four core mechanisms",
+      "text": "### 1. Apprenticeship Law\n**Statute:** \"An Act to amend the Vagrant Laws of this State\"\n\n- Authorized state and county courts to \"apprentice\" Black children whose parents were unable to provide for them, or whom courts deemed \"to better their condition\"\n- \"Former masters\" had preferential right to apprentice their formerly-enslaved children\n- Apprenticed children could be retaken by force if they ran; whippings authorized for \"moral turpitude\"\n- In practice: returned thousands of Black children to the labor of their pre-war enslavers, with parents having no legal standing to object\n\n### 2. Vagrancy Law\n**Statute:** Section 2 of \"An Act to amend the Vagrant Laws of this State\"\n\n> \"All free negroes and mulattoes over the age of eighteen years, found on the second Monday in January, 1866, or thereafter, with no lawful employment or business... shall be deemed and considered vagrants, and on conviction thereof shall be fined in the sum of not exceeding fifty dollars...\"\n\n- Any Black adult without a written employment contract for the year was a vagrant\n- Conviction carried a fine; inability to pay the fine resulted in being \"hired out\" by the sheriff to anyone willing to pay the fine\n- Practical effect: Black workers were legally compelled to sign annual labor contracts, almost always with their pre-war enslavers, on terms set by the employer\n\n### 3. Civil Rights Restrictions\n\n- Black persons could not own or rent land outside incorporated towns (effectively forced into wage labor on white-owned plantations)\n- Black persons could not testify against white persons in court (any white-on-Black crime was effectively impossible to prosecute)\n- Black persons could not bear arms without specific license from the local Board of Police\n- Black-white intermarriage was prohibited; conviction carried life imprisonment\n\n### 4. Labor Contract Enforcement\n\n- Annual labor contracts were enforced by criminal law: a Black worker who left employment before the contract's end could be arrested as a vagrant or for \"fraud\"\n- Wages were typically a share of the crop, payable at year's end\n- \"Crop liens\" and \"furnish merchant\" arrangements ensured workers ended each year in debt to the employer; debt rolled over and bound them to another year of contract\n- This was the legal architecture of **debt peonage**, which persisted across the South into the 1940s"
+    },
+    {
+      "chunk_id": "mississippi_black_codes#what_they_were",
+      "citation_id": "mississippi_black_codes",
+      "doc_title": "Mississippi Black Codes (1865) — Structure and Mechanism",
+      "file": "sources/primary/06_Black_Codes_Mississippi_1865.md",
+      "group": "primary_sources",
+      "section": "What they were",
+      "text": "Laws passed by white-controlled Southern state legislatures in late 1865 and 1866 to regulate the conduct, labor, and movement of formerly-enslaved Black people. Mississippi's were the first and most comprehensive; other Confederate states adopted similar codes within months. Together they constituted the legal framework that effectively re-instituted near-slavery conditions through state law, and triggered the federal Civil Rights Act of 1866 and the 14th Amendment as Congressional responses."
+    },
+    {
+      "chunk_id": "mississippi_black_codes#where_to_read_the_original_statutes",
+      "citation_id": "mississippi_black_codes",
+      "doc_title": "Mississippi Black Codes (1865) — Structure and Mechanism",
+      "file": "sources/primary/06_Black_Codes_Mississippi_1865.md",
+      "group": "primary_sources",
+      "section": "Where to read the original statutes",
+      "text": "- *Laws of the State of Mississippi, Passed at a Regular Session of the Mississippi Legislature, Held in the City of Jackson, October, November, and December, 1865* — available via HathiTrust digital library and the Mississippi Department of Archives and History\n- Reproduced in part in *The Black Codes of the South* by Theodore B. Wilson (University of Alabama Press, 1965)"
+    },
+    {
+      "chunk_id": "mississippi_black_codes#why_this_matters_as_system_design",
+      "citation_id": "mississippi_black_codes",
+      "doc_title": "Mississippi Black Codes (1865) — Structure and Mechanism",
+      "file": "sources/primary/06_Black_Codes_Mississippi_1865.md",
+      "group": "primary_sources",
+      "section": "Why this matters as system design",
+      "text": "The Mississippi Black Codes are the historical proof-text for how state legislatures can effectively re-establish a labor regime that the federal Constitution forbids, by:\n\n1. Criminalizing routine behavior (vagrancy = being unemployed)\n2. Setting fines that cannot be paid in cash, only in labor\n3. Channeling the labor extraction back to the same parties who had previously held legal title to the workers\n4. Restricting the courts that could review the system (no Black testimony against whites)\n5. Restricting the property and self-defense rights that would allow exit (no land ownership outside towns; no firearms)\n\nThe same pattern recurs in convict leasing (1865-1928), debt peonage (1865-1940s), and arguably in modern bail systems, fines-and-fees regimes, and probation conditions that turn poverty into criminal liability."
+    },
+    {
+      "chunk_id": "plessy_v_ferguson#cross_references_in_this_pack",
+      "citation_id": "plessy_v_ferguson",
+      "doc_title": "Plessy v. Ferguson (1896) — \"Separate But Equal\"",
+      "file": "sources/primary/07_Plessy_v_Ferguson_1896_decision.md",
+      "group": "primary_sources",
+      "section": "Cross-references in this pack",
+      "text": "- File 02 — 14th Amendment (the rights *Plessy* read narrowly)\n- File 08 — Brown v. Board (the case that overruled *Plessy* in education, 58 years later)\n- File 10 — Fair Housing Act 1968 (federal statutory remedy where *Plessy*-era housing covenants had operated)\n- Summary 03 — *Caste* (Isabel Wilkerson) for the framework of American racial system as caste"
+    },
+    {
+      "chunk_id": "plessy_v_ferguson#how_it_was_overruled",
+      "citation_id": "plessy_v_ferguson",
+      "doc_title": "Plessy v. Ferguson (1896) — \"Separate But Equal\"",
+      "file": "sources/primary/07_Plessy_v_Ferguson_1896_decision.md",
+      "group": "primary_sources",
+      "section": "How it was overruled",
+      "text": "- **Sweatt v. Painter (1950)** and **McLaurin v. Oklahoma State Regents (1950)** — Court began requiring genuine equality of graduate-school facilities, beginning to chip at *Plessy*\n- **Brown v. Board of Education (1954)** — Court unanimously overruled *Plessy* in the context of public education (file 08)\n- **Browder v. Gayle (1956)** — extended *Brown* to public transportation (the Montgomery Bus Boycott case)\n- **Loving v. Virginia (1967)** — finally struck down anti-miscegenation laws\n\nCivil Rights Act of 1964 and Fair Housing Act of 1968 (file 10) extended the principle by federal statute to private accommodation, employment, and housing."
+    },
+    {
+      "chunk_id": "plessy_v_ferguson#preamble",
+      "citation_id": "plessy_v_ferguson",
+      "doc_title": "Plessy v. Ferguson (1896) — \"Separate But Equal\"",
+      "file": "sources/primary/07_Plessy_v_Ferguson_1896_decision.md",
+      "group": "primary_sources",
+      "section": null,
+      "text": "**Citation:** 163 U.S. 537 (1896)\n**Decided:** May 18, 1896\n**Vote:** 7-1 (Justice Brewer did not participate)\n**Source:** US Reports, public domain\n**License:** Public domain"
+    },
+    {
+      "chunk_id": "plessy_v_ferguson#the_court_s_holding",
+      "citation_id": "plessy_v_ferguson",
+      "doc_title": "Plessy v. Ferguson (1896) — \"Separate But Equal\"",
+      "file": "sources/primary/07_Plessy_v_Ferguson_1896_decision.md",
+      "group": "primary_sources",
+      "section": "The Court's holding",
+      "text": "**The law did not violate either Amendment.** Justice Henry Billings Brown delivered the opinion for the Court (7-1).\n\n### Key passages from Justice Brown's majority opinion\n\nOn the 13th Amendment:\n> \"The object of the [Thirteenth] amendment was undoubtedly to abolish slavery, as that institution had previously existed in the United States... A statute which implies merely a legal distinction between the white and colored races... has no tendency to destroy the legal equality of the two races, or re-establish a state of involuntary servitude.\"\n\nOn the 14th Amendment:\n> \"The object of the amendment was undoubtedly to enforce the absolute equality of the two races before the law, but in the nature of things it could not have been intended to abolish distinctions based upon color, or to enforce social, as distinguished from political, equality, or a commingling of the two races upon terms unsatisfactory to either.\"\n\n> \"Laws permitting, and even requiring, [racial] separation in places where they are liable to be brought into contact do not necessarily imply the inferiority of either race to the other... If one race be inferior to the other socially, the Constitution of the United States cannot put them upon the same plane.\"\n\n### Justice John Marshall Harlan's solo dissent\n\n> \"The white race deems itself to be the dominant race in this country. And so it is, in prestige, in achievements, in education, in wealth and in power. So, I doubt not, it will continue to be for all time, if it remains true to its great heritage, and holds fast to the principles of constitutional liberty. **But in view of the constitution, in the eye of the law, there is in this country no superior, dominant, ruling class of citizens. There is no caste here. Our constitution is color-blind, and neither knows nor tolerates classes among citizens.**\"\n\n> \"In my opinion, the judgment this day rendered will, in time, prove to be quite as pernicious as the decision made by this tribunal in the *Dred Scott* Case.\"\n\nHarlan was correct on both predictions. *Plessy* governed for 58 years."
+    },
+    {
+      "chunk_id": "plessy_v_ferguson#the_legal_question",
+      "citation_id": "plessy_v_ferguson",
+      "doc_title": "Plessy v. Ferguson (1896) — \"Separate But Equal\"",
+      "file": "sources/primary/07_Plessy_v_Ferguson_1896_decision.md",
+      "group": "primary_sources",
+      "section": "The legal question",
+      "text": "Did Louisiana's Separate Car Act violate the 13th and 14th Amendments?"
+    },
+    {
+      "chunk_id": "plessy_v_ferguson#what_separate_but_equal_meant_in_practice",
+      "citation_id": "plessy_v_ferguson",
+      "doc_title": "Plessy v. Ferguson (1896) — \"Separate But Equal\"",
+      "file": "sources/primary/07_Plessy_v_Ferguson_1896_decision.md",
+      "group": "primary_sources",
+      "section": "What \"separate but equal\" meant in practice",
+      "text": "The doctrine permitted state-mandated racial segregation in:\n- Schools (Black schools received per-pupil funding 25-75% lower than white schools across the South for decades)\n- Public transportation\n- Hotels, restaurants, theaters, parks\n- Hospitals\n- Cemeteries\n- Public restrooms and water fountains\n- Workplaces (including federal civil service positions, segregated by Wilson administration order in 1913)\n- Housing (via restrictive covenants, later via federal redlining; see file 12 and Summary 02)\n- Even courtroom Bibles in some jurisdictions, where Black witnesses swore on a separate Bible\n\nThe \"equal\" half of \"separate but equal\" was almost never enforced. *Plessy*'s framework allowed state legislatures to impose any segregation they wished as long as the *theoretical* facilities for both races existed. Courts rarely scrutinized whether actual facilities were equal."
+    },
+    {
+      "chunk_id": "plessy_v_ferguson#what_was_at_issue",
+      "citation_id": "plessy_v_ferguson",
+      "doc_title": "Plessy v. Ferguson (1896) — \"Separate But Equal\"",
+      "file": "sources/primary/07_Plessy_v_Ferguson_1896_decision.md",
+      "group": "primary_sources",
+      "section": "What was at issue",
+      "text": "Homer Plessy, a Louisiana resident classified as 7/8 white and 1/8 Black, was arrested on June 7, 1892 for sitting in a \"whites only\" railway car in violation of Louisiana's **Separate Car Act of 1890**. The act required separate railway accommodations for white and \"colored\" passengers and made it a misdemeanor for railway companies to permit racial mixing in coaches.\n\nPlessy was selected as the test case by a New Orleans civil rights group, the *Comité des Citoyens*, to challenge the law's constitutionality."
+    },
+    {
+      "chunk_id": "plessy_v_ferguson#where_to_read_the_original",
+      "citation_id": "plessy_v_ferguson",
+      "doc_title": "Plessy v. Ferguson (1896) — \"Separate But Equal\"",
+      "file": "sources/primary/07_Plessy_v_Ferguson_1896_decision.md",
+      "group": "primary_sources",
+      "section": "Where to read the original",
+      "text": "- Cornell Legal Information Institute — `law.cornell.edu/supremecourt/text/163/537`\n- US Reports volume 163, page 537 (any law library)\n- Public domain via Project Gutenberg and the Library of Congress"
+    },
+    {
+      "chunk_id": "plessy_v_ferguson#why_this_matters_as_system_design",
+      "citation_id": "plessy_v_ferguson",
+      "doc_title": "Plessy v. Ferguson (1896) — \"Separate But Equal\"",
+      "file": "sources/primary/07_Plessy_v_Ferguson_1896_decision.md",
+      "group": "primary_sources",
+      "section": "Why this matters as system design",
+      "text": "*Plessy* is the legal architecture by which constitutional equality was translated into constitutional acceptance of racial caste. Its operative move was rhetorical: distinguishing \"political\" equality (which the 14th Amendment protected) from \"social\" equality (which it did not), and locating *segregation* in the latter category. This bifurcation has analogs in modern discourse — \"we treat everyone the same\" while institutional outcomes differ by race — and the *Plessy* technique of locating systematic disadvantage outside the scope of the law's concern is recognizable in much of post-1968 colorblind jurisprudence."
+    },
+    {
+      "chunk_id": "voting_rights_act_1965#brnovich_v_dnc_2021_narrowing_section_2",
+      "citation_id": "voting_rights_act_1965",
+      "doc_title": "Voting Rights Act of 1965",
+      "file": "sources/primary/09_Voting_Rights_Act_1965_full_text.md",
+      "group": "primary_sources",
+      "section": "Brnovich v. DNC (2021) — narrowing Section 2",
+      "text": "In *Brnovich v. Democratic National Committee, 594 U.S. ___ (2021)*, the Supreme Court (6-3) substantially narrowed the standard for proving Section 2 violations of the VRA, making it harder for plaintiffs to challenge restrictive voting laws on disparate-impact grounds."
+    },
+    {
+      "chunk_id": "voting_rights_act_1965#core_provisions",
+      "citation_id": "voting_rights_act_1965",
+      "doc_title": "Voting Rights Act of 1965",
+      "file": "sources/primary/09_Voting_Rights_Act_1965_full_text.md",
+      "group": "primary_sources",
+      "section": "Core provisions",
+      "text": "### Section 2 — Permanent nationwide ban\n\n> \"No voting qualification or prerequisite to voting, or standard, practice, or procedure shall be imposed or applied by any State or political subdivision to deny or abridge the right of any citizen of the United States to vote on account of race or color.\"\n\nSection 2 applied nationwide and forever. It is the operative federal statute against vote denial and dilution.\n\n### Section 4 — The \"coverage formula\"\n\nSection 4(b) defined which jurisdictions were subject to the most aggressive remedies. Originally covered:\n- Any state or political subdivision that, as of November 1, 1964:\n  - Maintained a \"test or device\" (literacy test, good-character test, vouching requirement, etc.) AND\n  - Had voter registration or turnout below 50% of voting-age population in the November 1964 presidential election\n\nThis formula initially covered Alabama, Georgia, Louisiana, Mississippi, South Carolina, Virginia, and parts of North Carolina. The formula was updated by Congress in 1970, 1975, and 1982.\n\n### Section 5 — Preclearance\n\nThe most powerful provision. Covered jurisdictions could not enact or enforce any change in voting laws or practices without first obtaining preapproval (\"preclearance\") from either:\n- The US Attorney General, or\n- A three-judge panel of the US District Court for the District of Columbia\n\nThe preapproval requirement applied to anything from new voter ID laws down to relocating a single polling place. The covered jurisdiction bore the burden of proving the change was *not* discriminatory in purpose or effect.\n\n### Section 6-9 — Federal examiners and observers\n\nAuthorized the Attorney General to dispatch federal examiners to register voters in covered jurisdictions, bypassing local registrars who had refused to register Black voters. Federal observers could monitor elections.\n\n### Section 4(e) — Banning literacy tests\n\nBanned the use of literacy tests as a prerequisite to voting in covered jurisdictions. Extended nationwide by the 1970 amendments.\n\n### Section 10 — Findings on poll taxes\n\nFound state poll taxes had a discriminatory purpose and effect. Authorized the Attorney General to challenge state poll taxes in federal court. (State poll taxes had not been banned by the 24th Amendment, which only banned them for federal elections.) *Harper v. Virginia State Board of Elections* (1966) held state poll taxes unconstitutional."
+    },
+    {
+      "chunk_id": "voting_rights_act_1965#cross_references_in_this_pack",
+      "citation_id": "voting_rights_act_1965",
+      "doc_title": "Voting Rights Act of 1965",
+      "file": "sources/primary/09_Voting_Rights_Act_1965_full_text.md",
+      "group": "primary_sources",
+      "section": "Cross-references in this pack",
+      "text": "- File 03 — 15th Amendment (the right the VRA finally enforced after 95 years)\n- File 05 — Compromise of 1877 (the federal withdrawal that necessitated the VRA)\n- Summary 05 — *From Jim Crow to Civil Rights* (Klarman) for the political dynamics that finally produced enforcement"
+    },
+    {
+      "chunk_id": "voting_rights_act_1965#preamble",
+      "citation_id": "voting_rights_act_1965",
+      "doc_title": "Voting Rights Act of 1965",
+      "file": "sources/primary/09_Voting_Rights_Act_1965_full_text.md",
+      "group": "primary_sources",
+      "section": null,
+      "text": "**Citation:** Public Law 89-110, 79 Stat. 437\n**Signed:** August 6, 1965 by President Lyndon B. Johnson\n**Source:** US Statutes at Large, public domain\n**License:** Public domain"
+    },
+    {
+      "chunk_id": "voting_rights_act_1965#reauthorizations",
+      "citation_id": "voting_rights_act_1965",
+      "doc_title": "Voting Rights Act of 1965",
+      "file": "sources/primary/09_Voting_Rights_Act_1965_full_text.md",
+      "group": "primary_sources",
+      "section": "Reauthorizations",
+      "text": "The Section 4 coverage formula and Section 5 preclearance were temporary provisions, subject to expiration unless Congress reauthorized them:\n\n- **1970** — reauthorized for 5 years; literacy tests banned nationwide; voting age lowered to 18 (later constitutionalized via 26th Amendment)\n- **1975** — reauthorized for 7 years; expanded coverage to language minorities (Latino, Asian-American, Native American, Alaska Native communities); required bilingual ballots in covered jurisdictions\n- **1982** — reauthorized for 25 years; amended Section 2 to allow plaintiffs to prove discrimination by showing discriminatory *effect* (not only intent) — overruling *Mobile v. Bolden* (1980)\n- **2006** — reauthorized for 25 years (to 2031), passed unanimously in the Senate (98-0) and 390-33 in the House; signed by President George W. Bush"
+    },
+    {
+      "chunk_id": "voting_rights_act_1965#shelby_county_v_holder_2013_the_gutting",
+      "citation_id": "voting_rights_act_1965",
+      "doc_title": "Voting Rights Act of 1965",
+      "file": "sources/primary/09_Voting_Rights_Act_1965_full_text.md",
+      "group": "primary_sources",
+      "section": "Shelby County v. Holder (2013) — the gutting",
+      "text": "In **Shelby County v. Holder, 570 U.S. 529 (2013)**, the Supreme Court (5-4) struck down Section 4(b) — the coverage formula. Without a coverage formula, Section 5 preclearance had no list of jurisdictions to apply to.\n\nChief Justice John Roberts's majority opinion:\n\n> \"Our country has changed. While any racial discrimination in voting is too much, Congress must ensure that the legislation it passes to remedy that problem speaks to current conditions.\"\n\nJustice Ruth Bader Ginsburg's dissent:\n\n> \"Throwing out preclearance when it has worked and is continuing to work to stop discriminatory changes is like throwing away your umbrella in a rainstorm because you are not getting wet.\"\n\nWithin 24 hours of *Shelby County*, Texas, North Carolina, and several other formerly-covered states announced new voter ID requirements, polling-place closures, and registration changes that had previously been blocked under preclearance. Within four years, several thousand polling places had been closed in formerly-covered counties; voter ID requirements proliferated; voter purges accelerated."
+    },
+    {
+      "chunk_id": "voting_rights_act_1965#what_the_vra_accomplished_within_five_years",
+      "citation_id": "voting_rights_act_1965",
+      "doc_title": "Voting Rights Act of 1965",
+      "file": "sources/primary/09_Voting_Rights_Act_1965_full_text.md",
+      "group": "primary_sources",
+      "section": "What the VRA accomplished within five years",
+      "text": "- **Mississippi Black registration**: 6.7% (1964) → 59.8% (1967) → 67% (1969)\n- **Alabama Black registration**: 19.4% (1964) → 51.6% (1967) → 64% (1969)\n- **Louisiana Black registration**: 31.6% (1964) → 58.9% (1967) → 60% (1969)\n- **Number of Black elected officials in the South**: ~100 (1964) → 1,469 (1970) → 5,300+ (1990)\n\nThe pattern of facially-neutral disenfranchisement that had operated for 75-95 years was substantially dismantled within ~5 years of federal enforcement."
+    },
+    {
+      "chunk_id": "voting_rights_act_1965#where_the_vra_stands_today",
+      "citation_id": "voting_rights_act_1965",
+      "doc_title": "Voting Rights Act of 1965",
+      "file": "sources/primary/09_Voting_Rights_Act_1965_full_text.md",
+      "group": "primary_sources",
+      "section": "Where the VRA stands today",
+      "text": "- Section 2 is in force but narrowed\n- Section 4(b) coverage formula is dead (struck down 2013)\n- Section 5 preclearance is dead in operation (no covered jurisdictions; would require new coverage formula from Congress, which has not been enacted)\n- The John Lewis Voting Rights Advancement Act and the For the People Act (proposed federal legislation to restore preclearance) have failed to pass the Senate\n- State-level voting changes — voter ID, polling place reductions, mail-ballot restrictions, registration purges, gerrymandering — proceed largely without federal-law constraint"
+    },
+    {
+      "chunk_id": "voting_rights_act_1965#where_to_read_the_full_text",
+      "citation_id": "voting_rights_act_1965",
+      "doc_title": "Voting Rights Act of 1965",
+      "file": "sources/primary/09_Voting_Rights_Act_1965_full_text.md",
+      "group": "primary_sources",
+      "section": "Where to read the full text",
+      "text": "- US National Archives — `archives.gov`\n- Cornell LII — `law.cornell.edu/uscode/text/52`\n- Original text of the 1965 Act and all amendments via the Department of Justice Civil Rights Division at `justice.gov/crt/voting-rights-act-1965`"
+    },
+    {
+      "chunk_id": "voting_rights_act_1965#why_it_was_enacted",
+      "citation_id": "voting_rights_act_1965",
+      "doc_title": "Voting Rights Act of 1965",
+      "file": "sources/primary/09_Voting_Rights_Act_1965_full_text.md",
+      "group": "primary_sources",
+      "section": "Why it was enacted",
+      "text": "The 15th Amendment (file 03) had been ratified in 1870. By 1964, ninety-four years later, Black voter registration in Mississippi was 6.7%, in Alabama 19.4%, and in Louisiana 31.6% — compared to white registration in those states of 70-90%. The mechanisms that had nullified the 15th Amendment (literacy tests, poll taxes, grandfather clauses, white primaries, intimidation, registrar discretion) remained in place across the Deep South.\n\nThe immediate political triggers:\n\n- **March 7, 1965** — \"Bloody Sunday.\" 600 civil rights marchers attempting to walk from Selma to Montgomery, Alabama, were attacked by Alabama state troopers and county deputies on the Edmund Pettus Bridge. Television footage of the beating was broadcast nationally that evening, interrupting ABC's broadcast of *Judgment at Nuremberg*.\n- **March 15, 1965** — President Johnson addressed Congress, calling for a voting rights act, ending with the phrase from a movement spiritual: \"And we shall overcome.\"\n- **March 21-25, 1965** — A second Selma-to-Montgomery march, now under federal protection, completed the journey.\n- **August 6, 1965** — Johnson signed the VRA in the Capitol Rotunda, with Martin Luther King Jr. and Rosa Parks present."
+    },
+    {
+      "chunk_id": "voting_rights_act_1965#why_this_matters_as_system_design",
+      "citation_id": "voting_rights_act_1965",
+      "doc_title": "Voting Rights Act of 1965",
+      "file": "sources/primary/09_Voting_Rights_Act_1965_full_text.md",
+      "group": "primary_sources",
+      "section": "Why this matters as system design",
+      "text": "The VRA is the proof case for what federal civil-rights enforcement can accomplish when it is actually deployed: registration tripled in five years across states that had blocked it for nearly a century. It is also the proof case for how durable that enforcement actually is: the most powerful provisions were judicially neutered after 48 years, reverting voting policy in formerly-covered jurisdictions to state-level discretion.\n\nThe lesson: federal protection of constitutional rights operates only as long as federal courts and Congress maintain the enforcement architecture. Civil rights are not self-executing."
+    }
+  ],
+  "schema_version": "1.0",
+  "unmapped_sources": []
+}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>HydraAI retrieval demo</title>
+  <link rel="stylesheet" href="grounding.css">
+</head>
+<body>
+  <div class="demo">
+    <header class="demo-head">
+      <div>
+        <h1 class="demo-title">HYDRAAI · RETRIEVAL</h1>
+        <p class="demo-sub">Lexical retrieval over the sample packs. Every answer shows where it came from, or says nothing matched.</p>
+      </div>
+      <span id="mode" class="mode">checking...</span>
+    </header>
+
+    <section id="messages" class="messages"></section>
+  </div>
+
+  <footer class="ask">
+    <form id="ask-form">
+      <input id="ask-input" type="text" placeholder="Ask about the sample documents..." aria-label="Question" autocomplete="off">
+      <button type="submit">Ask</button>
+      <button type="button" id="clear" class="btn-ghost">clear</button>
+    </form>
+  </footer>
+
+  <!-- retrieval.js must load first: grounding.js reads window.HydraRetrieval. -->
+  <script src="retrieval.js"></script>
+  <script src="grounding.js"></script>
+</body>
+</html>

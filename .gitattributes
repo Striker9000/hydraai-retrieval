@@ -1,0 +1,2 @@
+# Pack bytes are pinned: the index is checked byte-for-byte against a fresh build.
+packs/** -text

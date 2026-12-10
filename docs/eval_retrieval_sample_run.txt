@@ -1,0 +1,41 @@
+Pack: Pack_01_History_Sample
+Chunks: 84
+
+ANSWERABLE (10)
+------------------------------------------------------------------------------
+  MISS why are prisoners allowed to work for almost nothing
+       want 13th_amendment                 got plessy_v_ferguson (cov 0.40, 2 terms)
+       state=thin  top3=['plessy_v_ferguson']
+  OK   what stopped states from denying someone equal protection under law
+       want 14th_amendment                 got 14th_amendment (cov 0.50, 4 terms)
+  ~3   when did black men get the vote
+       want 15th_amendment                 got 13th_amendment (cov 0.50, 2 terms)
+       state=cited  top3=['13th_amendment', '14th_amendment', '15th_amendment']
+  OK   what agency was set up to help formerly enslaved people after the war
+       want freedmens_bureau_act_1865      got freedmens_bureau_act_1865 (cov 0.67, 6 terms)
+  OK   what ended reconstruction
+       want compromise_of_1877             got compromise_of_1877 (cov 1.00, 2 terms)
+  OK   what laws forced freedmen into labor contracts right after emancipation
+       want mississippi_black_codes        got mississippi_black_codes (cov 0.62, 5 terms)
+  OK   what case said separate but equal was fine
+       want plessy_v_ferguson              got plessy_v_ferguson (cov 0.60, 3 terms)
+  OK   which supreme court decision desegregated schools
+       want brown_v_board                  got brown_v_board (cov 0.60, 3 terms)
+  OK   what law banned literacy tests for voting
+       want voting_rights_act_1965         got voting_rights_act_1965 (cov 0.80, 4 terms)
+  OK   how did the government decide which neighborhoods were too risky to lend in
+       want holc_grading_codes_1937        got holc_grading_codes_1937 (cov 0.50, 3 terms)
+
+UNANSWERABLE (3) - correct behaviour is refusal
+------------------------------------------------------------------------------
+  OK   what is the capital of portugal
+  OK   how do i change a tyre on a 2014 honda civic
+  OK   what were the terms of the treaty of westphalia
+
+==============================================================================
+  rank-1 correct : 8 / 10
+  top-3 correct  : 9 / 10
+  refused OK     : 3 / 3
+
+  BAR: 7 of 10 at rank one       VERDICT: PASS
+==============================================================================

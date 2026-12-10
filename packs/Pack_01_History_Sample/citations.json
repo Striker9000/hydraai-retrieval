@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0",
+  "primary_sources": [
+    {
+      "id": "13th_amendment",
+      "title": "13th Amendment to the US Constitution",
+      "date": "1865-12-06",
+      "source": "US National Archives",
+      "license": "public domain",
+      "file": "sources/primary/01_13th_Amendment_full_text.md"
+    },
+    {
+      "id": "14th_amendment",
+      "title": "14th Amendment to the US Constitution",
+      "date": "1868-07-09",
+      "source": "US National Archives",
+      "license": "public domain",
+      "file": "sources/primary/02_14th_Amendment_full_text.md"
+    },
+    {
+      "id": "15th_amendment",
+      "title": "15th Amendment to the US Constitution",
+      "date": "1870-02-03",
+      "source": "US National Archives",
+      "license": "public domain",
+      "file": "sources/primary/03_15th_Amendment_full_text.md"
+    },
+    {
+      "id": "freedmens_bureau_act_1865",
+      "title": "Bureau of Refugees, Freedmen, and Abandoned Lands Act",
+      "date": "1865-03-03",
+      "source": "US Statutes at Large 13 Stat. 507",
+      "license": "public domain",
+      "file": "sources/primary/04_Freedmens_Bureau_Act_1865.md"
+    },
+    {
+      "id": "compromise_of_1877",
+      "title": "Compromise of 1877 timeline",
+      "date": "1876-1877",
+      "source": "Congressional Record + contemporaneous reporting",
+      "license": "public domain",
+      "file": "sources/primary/05_Compromise_of_1877_timeline.md"
+    },
+    {
+      "id": "mississippi_black_codes",
+      "title": "Mississippi Black Codes (1865)",
+      "date": "1865-11",
+      "source": "Mississippi General Laws 1865",
+      "license": "public domain",
+      "file": "sources/primary/06_Black_Codes_Mississippi_1865.md"
+    },
+    {
+      "id": "plessy_v_ferguson",
+      "title": "Plessy v. Ferguson, 163 U.S. 537",
+      "date": "1896-05-18",
+      "source": "US Reports",
+      "license": "public domain",
+      "file": "sources/primary/07_Plessy_v_Ferguson_1896_decision.md"
+    },
+    {
+      "id": "brown_v_board",
+      "title": "Brown v. Board of Education, 347 U.S. 483",
+      "date": "1954-05-17",
+      "source": "US Reports",
+      "license": "public domain",
+      "file": "sources/primary/08_Brown_v_Board_1954_decision.md"
+    },
+    {
+      "id": "voting_rights_act_1965",
+      "title": "Voting Rights Act of 1965",
+      "date": "1965-08-06",
+      "source": "Public Law 89-110, 79 Stat. 437",
+      "license": "public domain",
+      "file": "sources/primary/09_Voting_Rights_Act_1965_full_text.md"
+    },
+    {
+      "id": "holc_grading_codes_1937",
+      "title": "HOLC Residential Security Map Grading Codes",
+      "date": "1937",
+      "source": "US National Archives RG 195; University of Richmond Mapping Inequality digitization",
+      "license": "public domain",
+      "file": "sources/primary/12_HOLC_redlining_map_codes_1937.md"
+    }
+  ],
+  "summarized_works": []
+}

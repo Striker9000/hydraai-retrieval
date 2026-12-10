@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "primary_sources": [
+    {
+      "id": "fair_housing_act_1968",
+      "title": "Fair Housing Act (Title VIII of Civil Rights Act of 1968)",
+      "date": "1968-04-11",
+      "source": "Public Law 90-284, 82 Stat. 73",
+      "license": "public domain",
+      "file": "sources/primary/10_Fair_Housing_Act_1968_full_text.md"
+    },
+    {
+      "id": "fha_underwriting_manual_1936",
+      "title": "FHA Underwriting Manual excerpts",
+      "date": "1936",
+      "source": "US National Archives RG 31",
+      "license": "public domain",
+      "file": "sources/primary/13_FHA_Underwriting_Manual_1936_excerpts.md"
+    }
+  ],
+  "summarized_works": []
+}

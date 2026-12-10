@@ -1,0 +1,38 @@
+# Real run of tests/e2e_grounding.py, 2026-12-09
+# llama.cpp b7400 llama-server, Llama 3.1 8B Instruct Q4_K_M, -c 4096 -ngl 99, laptop RTX A1000 6GB
+# Fallback 146-char system prompt (the product primer is private). Console printed em-dashes as a replacement char.
+
+server   : 127.0.0.1:8080
+primer   : 146 chars
+packs    : 01_History_Sample, 02_Housing_Sample
+
+Q: What law banned literacy tests for voting?
+   retrieval : cited  ['voting_rights_act_1965', '15th_amendment']
+   31.4s  According to passage [1] "Voting Rights Act of 1965 — Core provisions", Section 4(e) banned the use of literacy tests as a prerequisite to voting in covered jurisdictions. This provision extended nationwide by the 1970 amendments, and Secti...
+   OK
+
+Q: What ended Reconstruction?
+   retrieval : cited  ['compromise_of_1877', '15th_amendment']
+   26.1s  I used passage [1] File 02 — 14th Amendment (the rights formally protected, but not enforced post-1877) and passage [1] File 03 — 15th Amendment (same) which both contain the answer.   The Compromise of 1877 is the answer.
+   OK
+
+Q: What agency helped formerly enslaved people after the war?
+   retrieval : cited  ['freedmens_bureau_act_1865']
+   30.6s  According to source [1] "Freedmen's Bureau" by Bureau of Refugees, Freedmen, and Abandoned Lands, a federal agency housed in the Department of War helped ~4 million formerly-enslaved people transition to free life.   (used source: freedmens...
+   OK
+
+Q: What is the capital of Portugal?
+   retrieval : refused  (nothing)
+   104.7s  Nothing in the available content packs covers the question about the capital of Portugal. I am answering from my general training and knowledge, rather than from a specific source on this drive. The capital of Portugal is Lisbon.
+   OK
+
+Q: What were the terms of the Treaty of Westphalia?
+   retrieval : refused  (nothing)
+   122.6s  I must note that nothing in my content packs covers this question. However, based on my general knowledge, the Treaty of Westphalia was a series of peace treaties signed in 1648, marking the end of the Thirty Years' War and the Eighty Years...
+   OK
+
+======================================================================
+  grounded: 5 / 5
+======================================================================
+
+[exited with code 0]

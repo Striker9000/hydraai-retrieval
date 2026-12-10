@@ -1,0 +1,169 @@
+{
+  "chunk_count": 18,
+  "chunks": [
+    {
+      "chunk_id": "fair_housing_act_1968#core_provisions",
+      "citation_id": "fair_housing_act_1968",
+      "doc_title": "Fair Housing Act of 1968 (Title VIII of the Civil Rights Act of 1968)",
+      "file": "sources/primary/10_Fair_Housing_Act_1968_full_text.md",
+      "group": "primary_sources",
+      "section": "Core provisions",
+      "text": "### Section 804 — Prohibited acts in sale or rental\n\nIt is unlawful to:\n\n- (a) Refuse to sell or rent a dwelling because of race, color, religion, sex, familial status, or national origin\n- (b) Discriminate in the terms, conditions, or privileges of sale/rental\n- (c) Make, print, or publish any advertisement that indicates a preference based on protected characteristics\n- (d) Represent that a dwelling is unavailable when it is in fact available\n- (e) **\"Steering\"** — induce or attempt to induce a sale based on representations about the racial composition of a neighborhood\n- (f) **\"Blockbusting\"** — induce panic-selling by representing that a neighborhood is undergoing racial change\n\n### Section 805 — Prohibited acts in residential mortgage lending\n\nIt is unlawful for any person/entity engaged in the business of making residential real estate loans to discriminate against any person in:\n- The granting of a loan\n- The terms or conditions of a loan\n- (Effectively a federal ban on race-based mortgage lending discrimination)\n\n### Section 806 — Multiple-listing services\n\nOutlawed discrimination by real-estate brokerage organizations in providing access to multiple-listing services.\n\n### Section 808 — HUD authority\n\nThe Department of Housing and Urban Development (HUD) was charged with administering the Act. HUD was empowered to investigate complaints and refer cases to the Attorney General.\n\n### Section 813-814 — Enforcement\n\nOriginally limited:\n- HUD could only conciliate, not adjudicate\n- Justice Department could file pattern-or-practice suits\n- Private parties could sue but had to bring suits within 180 days\n- Attorney's fees were limited to $1,000 unless the case was a \"test case\" of \"general public importance\"\n\nThe 1988 amendments substantially strengthened enforcement: HUD was authorized to file administrative complaints; aggregated penalties; expanded protected classes to include disability and familial status (children)."
+    },
+    {
+      "chunk_id": "fair_housing_act_1968#cross_references_in_this_pack",
+      "citation_id": "fair_housing_act_1968",
+      "doc_title": "Fair Housing Act of 1968 (Title VIII of the Civil Rights Act of 1968)",
+      "file": "sources/primary/10_Fair_Housing_Act_1968_full_text.md",
+      "group": "primary_sources",
+      "section": "Cross-references in this pack",
+      "text": "- File 12 — HOLC redlining map codes 1937 (the federal segregation engineering the Act was attempting to undo)\n- File 13 — FHA Underwriting Manual 1936 (same)\n- Summary 02 — *The Color of Law* (Rothstein) for the full architecture of federally-engineered residential segregation"
+    },
+    {
+      "chunk_id": "fair_housing_act_1968#initially_exempt",
+      "citation_id": "fair_housing_act_1968",
+      "doc_title": "Fair Housing Act of 1968 (Title VIII of the Civil Rights Act of 1968)",
+      "file": "sources/primary/10_Fair_Housing_Act_1968_full_text.md",
+      "group": "primary_sources",
+      "section": "Initially exempt",
+      "text": "- Owner-occupied buildings with four or fewer units (the \"Mrs. Murphy\" exemption)\n- Single-family houses sold or rented without a real-estate agent (with conditions)\n- Religious organizations and private clubs (limited)"
+    },
+    {
+      "chunk_id": "fair_housing_act_1968#preamble",
+      "citation_id": "fair_housing_act_1968",
+      "doc_title": "Fair Housing Act of 1968 (Title VIII of the Civil Rights Act of 1968)",
+      "file": "sources/primary/10_Fair_Housing_Act_1968_full_text.md",
+      "group": "primary_sources",
+      "section": null,
+      "text": "**Citation:** Public Law 90-284, 82 Stat. 73; codified at 42 U.S.C. §§ 3601-3619\n**Signed:** April 11, 1968 by President Lyndon B. Johnson, seven days after the assassination of Martin Luther King Jr.\n**License:** Public domain"
+    },
+    {
+      "chunk_id": "fair_housing_act_1968#the_affirmatively_further_fair_housing_clause_section_808_e_5",
+      "citation_id": "fair_housing_act_1968",
+      "doc_title": "Fair Housing Act of 1968 (Title VIII of the Civil Rights Act of 1968)",
+      "file": "sources/primary/10_Fair_Housing_Act_1968_full_text.md",
+      "group": "primary_sources",
+      "section": "The \"affirmatively further fair housing\" clause (Section 808(e)(5))",
+      "text": "Required HUD and recipients of HUD funds to \"affirmatively further\" fair housing — to take proactive steps to undo segregation, not merely refrain from discrimination. This provision was largely dormant for decades.\n\nIn 2015, the Obama administration issued the **Affirmatively Furthering Fair Housing rule**, requiring local jurisdictions receiving HUD funds to assess fair-housing barriers and develop plans to address them. The Trump administration repealed this rule in 2020. The Biden administration began reinstating in 2021."
+    },
+    {
+      "chunk_id": "fair_housing_act_1968#what_the_act_did_and_didn_t_change",
+      "citation_id": "fair_housing_act_1968",
+      "doc_title": "Fair Housing Act of 1968 (Title VIII of the Civil Rights Act of 1968)",
+      "file": "sources/primary/10_Fair_Housing_Act_1968_full_text.md",
+      "group": "primary_sources",
+      "section": "What the Act did and didn't change",
+      "text": "### What it changed\n\n- Outlawed explicit refusal to sell/rent on racial grounds — these had been routine and openly advertised before 1968\n- Outlawed racial restrictive covenants (already unenforceable since *Shelley v. Kraemer* 1948 but still common in deeds; the Act made attempting to enforce them illegal)\n- Outlawed steering by real-estate agents\n- Outlawed redlining as an explicit lending practice\n- Created the legal framework for fair-housing enforcement\n\n### What it didn't change\n\n- The Act outlawed *future* discrimination but provided no remedy for the accumulated effects of three decades of federal housing-policy-driven segregation\n- It did not require integration; only prohibited discrimination\n- Enforcement was weak for the first two decades; HUD had inadequate authority, the Justice Department prioritized employment cases, private litigation had short statute of limitations\n- The Act did not regulate appraisal practices, which continued to undervalue homes in majority-Black neighborhoods (a practice documented continuously through the 2020s)\n- \"Predatory inclusion\" — discriminatory mortgage products marketed *to* Black borrowers (subprime mortgages, contract-for-deed sales, FHA-insured loans with inflated prices) — was not directly addressed; the 2008 financial crisis demonstrated how thoroughly this category persisted"
+    },
+    {
+      "chunk_id": "fair_housing_act_1968#where_to_read_the_full_text",
+      "citation_id": "fair_housing_act_1968",
+      "doc_title": "Fair Housing Act of 1968 (Title VIII of the Civil Rights Act of 1968)",
+      "file": "sources/primary/10_Fair_Housing_Act_1968_full_text.md",
+      "group": "primary_sources",
+      "section": "Where to read the full text",
+      "text": "- 42 U.S.C. §§ 3601-3619 — Cornell LII (`law.cornell.edu/uscode/text/42/chapter-45`)\n- HUD's Fair Housing Act overview at `hud.gov/program_offices/fair_housing_equal_opp/fair_housing_act_overview`\n- Original Public Law 90-284 text via the National Archives"
+    },
+    {
+      "chunk_id": "fair_housing_act_1968#why_it_was_enacted",
+      "citation_id": "fair_housing_act_1968",
+      "doc_title": "Fair Housing Act of 1968 (Title VIII of the Civil Rights Act of 1968)",
+      "file": "sources/primary/10_Fair_Housing_Act_1968_full_text.md",
+      "group": "primary_sources",
+      "section": "Why it was enacted",
+      "text": "By 1968, more than three decades of federal housing policy (FHA underwriting, HOLC redlining, urban renewal, public-housing siting; see file 12 and file 13) had produced extreme racial residential segregation. The Kerner Commission, appointed by Johnson after the 1967 Detroit and Newark uprisings, reported in February 1968 that:\n\n> \"Our nation is moving toward two societies, one black, one white — separate and unequal.\"\n\nThe Kerner Report identified housing segregation as the principal mechanism producing unequal access to schools, jobs, and public services. The Fair Housing Act was the federal legislative response.\n\nThe Act stalled in Congress for years. King's assassination on April 4, 1968 and the urban uprisings that followed created the political conditions for its passage. President Johnson signed it on April 11."
+    },
+    {
+      "chunk_id": "fair_housing_act_1968#why_this_matters_as_system_design",
+      "citation_id": "fair_housing_act_1968",
+      "doc_title": "Fair Housing Act of 1968 (Title VIII of the Civil Rights Act of 1968)",
+      "file": "sources/primary/10_Fair_Housing_Act_1968_full_text.md",
+      "group": "primary_sources",
+      "section": "Why this matters as system design",
+      "text": "The Fair Housing Act is the textbook case of how anti-discrimination legislation, even when passed, requires:\n\n1. Strong enforcement authority (originally lacking; partially remedied 1988)\n2. Adequate statutes of limitations (originally inadequate)\n3. Penalties large enough to deter (originally weak)\n4. Affirmative obligations to undo prior segregation (largely unenforced for ~50 years)\n5. Reach into adjacent practices like appraisal and predatory lending (still largely unaddressed)\n\nWithout these, anti-discrimination law operates as a paper barrier to *new* explicit discrimination while doing little about *accumulated* segregation effects or *facially-neutral* discriminatory mechanisms (zoning, school-district lines, mortgage securitization rating).\n\nThis is the same lesson as VRA enforcement and Brown v. Board enforcement: civil rights statutes are administrative architecture. Without sustained funding, agency leadership, court support, and follow-through, they produce limited change."
+    },
+    {
+      "chunk_id": "fha_underwriting_manual_1936#background",
+      "citation_id": "fha_underwriting_manual_1936",
+      "doc_title": "FHA Underwriting Manual (1936) — Key Excerpts",
+      "file": "sources/primary/13_FHA_Underwriting_Manual_1936_excerpts.md",
+      "group": "primary_sources",
+      "section": "Background",
+      "text": "The **Federal Housing Administration (FHA)** was created by the National Housing Act of 1934 to insure mortgages issued by private lenders, dramatically expanding mortgage availability and home ownership. FHA insurance allowed banks to issue 20+ year mortgages with low down payments — the standard American homeownership product was effectively created by FHA insurance.\n\nBy 1972, FHA had insured ~11 million home mortgages and helped finance about 1/3 of all housing in the country. The combined effect of FHA + the GI Bill's VA loan guarantee (which used FHA underwriting standards) is the principal mechanism by which post-WWII America built suburban middle-class wealth.\n\nThe 1936 *Underwriting Manual* set the standards FHA used to evaluate which mortgages it would insure. The manual was not a secret; it was the published federal underwriting standard, used by every FHA-participating lender for decades."
+    },
+    {
+      "chunk_id": "fha_underwriting_manual_1936#cross_references_in_this_pack",
+      "citation_id": "fha_underwriting_manual_1936",
+      "doc_title": "FHA Underwriting Manual (1936) — Key Excerpts",
+      "file": "sources/primary/13_FHA_Underwriting_Manual_1936_excerpts.md",
+      "group": "primary_sources",
+      "section": "Cross-references in this pack",
+      "text": "- File 12 — HOLC redlining map codes 1937 (the parallel/precursor federal mechanism)\n- File 10 — Fair Housing Act 1968 (the federal repudiation, with limitations)\n- Summary 02 — *The Color of Law* (Rothstein) for the comprehensive account"
+    },
+    {
+      "chunk_id": "fha_underwriting_manual_1936#key_sections_of_the_1936_manual",
+      "citation_id": "fha_underwriting_manual_1936",
+      "doc_title": "FHA Underwriting Manual (1936) — Key Excerpts",
+      "file": "sources/primary/13_FHA_Underwriting_Manual_1936_excerpts.md",
+      "group": "primary_sources",
+      "section": "Key sections of the 1936 Manual",
+      "text": "The Manual graded mortgage risk on a 100-point scale, with locations of property as one of the major scoring categories. Section content can be reconstructed from the cited primary text.\n\n### Section 935 — \"Stability of Neighborhood\"\n\n> \"If a neighborhood is to retain stability, it is necessary that properties shall continue to be occupied by the same social and racial classes.\"\n\n### Section 937 — \"Protection from Adverse Influences\"\n\n> \"Areas surrounding a location are investigated to determine whether incompatible racial and social groups are present, for the purpose of making a prediction regarding the probability of the location being invaded by such groups. If a neighborhood is to retain stability it is necessary that properties shall continue to be occupied by the same social and racial classes.\"\n\n> \"Natural or artificially established barriers will prove effective in protecting a neighborhood and the locations within it from adverse influences. Usually the protection against adverse influences afforded by these means include prevention of the infiltration of business and industrial uses, lower class occupancy, and inharmonious racial groups.\"\n\n(Bold note: \"inharmonious racial groups\" was federal regulatory language.)\n\n### Section 980 — Recommended Restrictive Covenants\n\nThe Manual encouraged use of racially restrictive covenants in new subdivisions and provided model covenant language. Recommended deed restrictions included:\n\n> \"Recommended restrictions should include provision for the following: Prohibition of the occupancy of properties except by the race for which they are intended.\"\n\nThe Manual provided a *model recommended deed restriction* that explicitly required white-only occupancy.\n\n### Section 233 — Property Standards\n\nRequired minimum lot sizes, setbacks, and other physical standards that were used to disqualify older urban neighborhoods (which were disproportionately occupied by Black families and white ethnic groups disfavored under HOLC grading).\n\n### \"Inharmonious Racial Groups\"\n\nThe Manual referred throughout to \"inharmonious racial groups\" and the \"incompatibility of racial and nationality groups.\" The operative effect was:\n\n- FHA refused to insure mortgages in neighborhoods that were nonwhite\n- FHA refused to insure mortgages in white neighborhoods that lacked restrictive covenants prohibiting future nonwhite occupancy\n- FHA effectively required white-only restrictive covenants on new suburban developments as a condition of insuring mortgages there"
+    },
+    {
+      "chunk_id": "fha_underwriting_manual_1936#preamble",
+      "citation_id": "fha_underwriting_manual_1936",
+      "doc_title": "FHA Underwriting Manual (1936) — Key Excerpts",
+      "file": "sources/primary/13_FHA_Underwriting_Manual_1936_excerpts.md",
+      "group": "primary_sources",
+      "section": null,
+      "text": "**Source:** Federal Housing Administration, *Underwriting Manual: Underwriting and Valuation Procedure Under Title II of the National Housing Act*, 1936 (revised editions through 1947+)\n**Repository:** US National Archives; reproduced in scholarly works including Rothstein's *The Color of Law* and Massey & Denton's *American Apartheid*\n**License:** Public domain (US federal agency work product)"
+    },
+    {
+      "chunk_id": "fha_underwriting_manual_1936#quantified_effect",
+      "citation_id": "fha_underwriting_manual_1936",
+      "doc_title": "FHA Underwriting Manual (1936) — Key Excerpts",
+      "file": "sources/primary/13_FHA_Underwriting_Manual_1936_excerpts.md",
+      "group": "primary_sources",
+      "section": "Quantified effect",
+      "text": "- Of the ~1.6 million FHA mortgages issued between 1934 and the end of WWII, **less than 2% went to nonwhite borrowers**\n- The total wealth transfer represented by FHA-insured suburban housing appreciation, by the 1960s, was on the order of *hundreds of billions of dollars in 1960s currency* (perhaps $1-3 trillion in modern equivalents) — almost entirely flowing to white families and their descendants\n- Post-war Black migration to Northern cities (the Second Great Migration, 1940-1970) coincided with the FHA suburb-building boom, but Black families were systematically excluded from the financing that made suburban homeownership accessible\n- This is the principal source of the present-day racial wealth gap (median Black household wealth ~10% of median white household wealth, 2020 census data)"
+    },
+    {
+      "chunk_id": "fha_underwriting_manual_1936#specific_fha_practices_implemented_under_the_manual",
+      "citation_id": "fha_underwriting_manual_1936",
+      "doc_title": "FHA Underwriting Manual (1936) — Key Excerpts",
+      "file": "sources/primary/13_FHA_Underwriting_Manual_1936_excerpts.md",
+      "group": "primary_sources",
+      "section": "Specific FHA practices implemented under the manual",
+      "text": "1. **Requiring restrictive covenants** — for the FHA to insure mortgages in a new subdivision, the developer often had to attach white-only racial covenants to all deeds. Levittown (NY, PA, NJ), suburban Long Island, Lakewood (CA), and thousands of similar postwar developments were built under these conditions.\n\n2. **Refusing insurance for racially mixed or \"transitioning\" areas** — areas where Black families had moved in, or might move in, were considered insufficiently stable.\n\n3. **Using HOLC-style grading internally** — FHA appraisers used the HOLC residential security map grades (file 12) directly in their underwriting evaluations.\n\n4. **Refusing to insure urban (especially Black) neighborhoods** — Federal mortgage insurance went almost entirely to greenfield suburban development for white families."
+    },
+    {
+      "chunk_id": "fha_underwriting_manual_1936#when_the_practices_ended",
+      "citation_id": "fha_underwriting_manual_1936",
+      "doc_title": "FHA Underwriting Manual (1936) — Key Excerpts",
+      "file": "sources/primary/13_FHA_Underwriting_Manual_1936_excerpts.md",
+      "group": "primary_sources",
+      "section": "When the practices ended",
+      "text": "- **1947** — FHA officially stopped requiring restrictive covenants (under public pressure following the *Shelley v. Kraemer* Supreme Court decision)\n- **1948** — *Shelley v. Kraemer*, 334 U.S. 1, held that judicial enforcement of racial restrictive covenants violated the 14th Amendment. State courts could no longer enforce them. The covenants remained in deeds but became unenforceable.\n- **1950** — FHA Underwriting Manual revised to remove explicit racial language. Practical underwriting practices continued to redline.\n- **1968** — Fair Housing Act (file 10) outlawed discrimination in mortgage lending. FHA officially adopted nondiscrimination policies.\n- **1968-1980s** — FHA shifted from suburb-building white-customer model to high-default-rate insurance for urban Black borrowers under \"predatory inclusion\" practices documented in books like Keeanga-Yamahtta Taylor's *Race for Profit* (2019)."
+    },
+    {
+      "chunk_id": "fha_underwriting_manual_1936#where_to_read_the_original",
+      "citation_id": "fha_underwriting_manual_1936",
+      "doc_title": "FHA Underwriting Manual (1936) — Key Excerpts",
+      "file": "sources/primary/13_FHA_Underwriting_Manual_1936_excerpts.md",
+      "group": "primary_sources",
+      "section": "Where to read the original",
+      "text": "- US National Archives — RG 31, Records of the Federal Housing Administration\n- *Underwriting Manual* (1936, revised 1947) — copies in major university research libraries; key excerpts reproduced in *The Color of Law* (Rothstein 2017), *American Apartheid* (Massey & Denton 1993), and *Crabgrass Frontier* (Jackson 1985)\n- *Race for Profit* (Taylor 2019) — for the post-1968 \"predatory inclusion\" continuation"
+    },
+    {
+      "chunk_id": "fha_underwriting_manual_1936#why_this_matters_as_system_design",
+      "citation_id": "fha_underwriting_manual_1936",
+      "doc_title": "FHA Underwriting Manual (1936) — Key Excerpts",
+      "file": "sources/primary/13_FHA_Underwriting_Manual_1936_excerpts.md",
+      "group": "primary_sources",
+      "section": "Why this matters as system design",
+      "text": "The FHA Underwriting Manual is the *most explicit* federal policy document in the racial-segregation record. Unlike covert practices that have to be documented through inference, the FHA's racial criteria were *the published federal regulatory standard*. They were available to anyone who looked. Generations of federal officials, bankers, appraisers, and real-estate agents implemented them.\n\nThis is the proof case for arguing that residential segregation, the racial wealth gap, the geography of urban-suburban schools, and the spatial distribution of opportunity in modern America are not the result of private preferences. They are the deliberate output of decades of federal policy, documented in writing, in surviving federal records.\n\nWhen public discourse asserts that historical discrimination has been remedied or that modern racial outcomes reflect individual choices: this Manual, plus the HOLC maps (file 12), are the documents that contradict that claim with primary-source evidence."
+    }
+  ],
+  "schema_version": "1.0",
+  "unmapped_sources": []
+}

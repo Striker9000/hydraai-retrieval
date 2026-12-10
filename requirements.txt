@@ -1,0 +1,3 @@
+# The retrieval code itself is standard library only.
+pytest>=8.0.0
+# Node.js 18+ must be on PATH for the Python/JS parity tests (they skip without it).
